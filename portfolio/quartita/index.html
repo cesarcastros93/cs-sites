@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<script>document.addEventListener("error",function(e){var el=e.target;if(el&&el.tagName==="IMG")el.style.visibility="hidden"},true);</script>
+<meta charset="utf-8">
+<title>A Original Quartita da Pampulha · Toda quarta · 18+</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A Original Quartita da Pampulha: festa toda quarta-feira em BH. Veja a próxima festa, line-up, camarotes, combos e compre seu ingresso com desconto. Proibido para menores de 18 anos.">
+<meta name="theme-color" content="#07040c">
+<meta property="og:title" content="A Original Quartita da Pampulha · 10 anos">
+<meta property="og:description" content="Toda quarta-feira na Pampulha. Ingressos com desconto aqui.">
+<meta property="og:image" content="img/flyer.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07040c; --gold:#f5c542; --gold2:#ffe08a; --gold3:#a8740a;
+  --pink:#ff3fa4; --vio:#8b3dff; --txt:#f3ece0; --mut:#b9ad98;
+  --card:rgba(16,10,24,.72); --line:rgba(245,197,66,.35);
+  --display:'Anton','Oswald','Impact',sans-serif; --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+html.intro-on,html.intro-on body{overflow:hidden}
+body{background:var(--bg);color:var(--txt);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+button{font-family:inherit}
+
+/* ---------- fundo: luzes de balada ---------- */
+#fundo{position:fixed;inset:-6% 0;z-index:0;pointer-events:none;background:#07040c url(img/noite-3.jpg) center/cover;opacity:.55;filter:saturate(1.25) contrast(1.1);will-change:transform}
+#fundo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(7,4,12,0),rgba(7,4,12,.78) 80%)}
+#luzes{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#site{position:relative;z-index:1}
+section{position:relative;padding:84px 20px}
+.wrap{max-width:1080px;margin:0 auto}
+.veil{background:linear-gradient(180deg,rgba(7,4,12,.6),rgba(7,4,12,.42))}
+
+/* ---------- tipografia ---------- */
+.kicker{font-family:var(--display);letter-spacing:.28em;font-size:.82rem;color:var(--pink);text-transform:uppercase;margin-bottom:10px;text-shadow:0 0 14px rgba(255,63,164,.6)}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,6.4vw,3.6rem);line-height:1.04;letter-spacing:.02em;
+  background:linear-gradient(180deg,#fff3c2 0%,var(--gold) 45%,var(--gold3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 0 #3a2603) drop-shadow(0 8px 18px rgba(245,197,66,.28));margin-bottom:14px}
+.lead{color:var(--mut);max-width:680px;margin-bottom:34px}
+.demo{font-size:.78rem;color:var(--mut);opacity:.85;margin-top:14px}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;cursor:pointer;border:0;
+  font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;font-size:1.05rem;padding:16px 28px;border-radius:14px;
+  color:#1a1000;background:linear-gradient(180deg,#ffe58a,var(--gold) 55%,#d99a0b);box-shadow:0 6px 0 #7a4f00,0 12px 28px rgba(245,197,66,.35);
+  transition:transform .18s,box-shadow .18s,filter .18s;position:relative}
+.btn:hover{transform:translateY(-3px) scale(1.07);filter:brightness(1.08);box-shadow:0 9px 0 #7a4f00,0 18px 40px rgba(245,197,66,.55)}
+.btn:active{transform:translateY(4px) scale(.98);box-shadow:0 2px 0 #7a4f00,0 4px 12px rgba(245,197,66,.3)}
+.btn.alt{color:var(--gold2);background:rgba(10,6,18,.7);border:2px solid var(--gold);box-shadow:0 0 22px rgba(245,197,66,.25)}
+.btn.alt:hover{box-shadow:0 0 34px rgba(245,197,66,.55)}
+.btn.xl{font-size:1.4rem;padding:22px 34px;width:min(100%,480px)}
+.btn.pulse{animation:pulse 1.8s ease-in-out infinite}
+.btn.wa{background:linear-gradient(180deg,#5cff7e,#25d366 55%,#128c3e);box-shadow:0 6px 0 #0a5a27,0 12px 28px rgba(37,211,102,.35);color:#032b10}
+.btn.wa:hover{box-shadow:0 9px 0 #0a5a27,0 18px 40px rgba(37,211,102,.55)}
+@keyframes pulse{0%,100%{box-shadow:0 6px 0 #7a4f00,0 12px 28px rgba(245,197,66,.35)}50%{box-shadow:0 6px 0 #7a4f00,0 12px 52px rgba(245,197,66,.85)}}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:50;overflow:hidden;border-bottom:2px solid var(--gold);
+  background:linear-gradient(100deg,#0a0610,#1d0b2e 40%,#2a0f3d 60%,#0a0610);box-shadow:0 8px 30px rgba(0,0,0,.6),0 0 24px rgba(245,197,66,.25)}
+.topo::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(245,197,66,.28) 50%,transparent 70%);transform:translateX(-100%);animation:sweep 5s linear infinite}
+.topo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--pink),var(--gold),var(--vio),var(--gold),var(--pink));background-size:200% 100%;animation:flow 4s linear infinite}
+@keyframes sweep{to{transform:translateX(100%)}}
+@keyframes flow{to{background-position:200% 0}}
+.topo .in{position:relative;z-index:1;max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:8px 14px}
+.topo .lg{height:46px;width:auto;filter:drop-shadow(0 0 10px rgba(245,197,66,.55))}
+.topo nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.topo nav::-webkit-scrollbar{display:none}
+.topo nav a{white-space:nowrap;text-decoration:none;font-family:var(--display);letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;padding:9px 12px;border-radius:10px;color:var(--gold2);transition:.18s}
+.topo nav a:hover{background:rgba(245,197,66,.16);color:#fff;transform:scale(1.08);text-shadow:0 0 12px var(--gold)}
+.topo nav a.cta{background:var(--gold);color:#1a1000}
+
+/* ---------- hero ---------- */
+.hero{min-height:calc(100svh - 62px);display:flex;align-items:center;text-align:center;padding-top:50px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/noite-1.jpg) center/cover;opacity:.55;animation:kb 22s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(7,4,12,0),rgba(7,4,12,.8) 80%),linear-gradient(180deg,rgba(7,4,12,.2),var(--bg))}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.14)}}
+.hero .wrap{position:relative;z-index:2}
+.hero .logo{width:min(88vw,580px);margin:0 auto 10px;filter:drop-shadow(0 0 26px rgba(245,197,66,.55));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) scale(1.02)}}
+.hero .sub{font-family:var(--display);letter-spacing:.2em;text-transform:uppercase;font-size:clamp(1rem,3.4vw,1.5rem);color:var(--gold2);margin-bottom:6px}
+.hero p.t{color:var(--mut);max-width:560px;margin:0 auto 22px}
+.count{display:flex;justify-content:center;gap:10px;margin:0 auto 26px}
+.count div{min-width:70px;padding:10px 8px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 0 20px rgba(245,197,66,.14)}
+.count b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;line-height:1.1;color:var(--gold2)}
+.count span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.count-t{font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);margin-bottom:10px;font-weight:600}
+.hero .btns{display:flex;flex-direction:column;align-items:center;gap:14px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(10,6,18,.65);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
+.chip.red{border-color:var(--pink);color:#ff8ac8}
+
+/* ---------- próxima festa ---------- */
+.banner{width:min(100%,920px);margin:0 auto 34px;border-radius:20px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 0 8px rgba(245,197,66,.1),0 30px 80px rgba(0,0,0,.75),0 0 80px rgba(245,197,66,.3);transition:transform .5s,box-shadow .5s}
+.banner:hover{transform:scale(1.015);box-shadow:0 0 0 8px rgba(245,197,66,.16),0 30px 90px rgba(0,0,0,.8),0 0 110px rgba(245,197,66,.5)}
+.banner img{width:100%;height:auto}
+.evinfo{max-width:920px;margin:0 auto}
+.evinfo .btn{display:flex;margin:0 auto}
+.faixa{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}
+.faixa .it{flex:1 1 150px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.faixa .it small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-weight:600}
+.faixa .it strong{font-family:var(--display);font-weight:400;font-size:1.5rem;letter-spacing:.03em;color:var(--gold2)}
+.lineup{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:22px}
+.dj{padding:16px;border-radius:14px;text-align:center;background:linear-gradient(160deg,rgba(139,61,255,.22),rgba(16,10,24,.8));border:1px solid rgba(139,61,255,.55);transition:.2s}
+.dj:hover{transform:translateY(-4px) scale(1.04);border-color:var(--gold);box-shadow:0 0 28px rgba(245,197,66,.3)}
+.dj small{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dj b{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:.04em}
+.notice{padding:14px 18px;border-radius:14px;border-left:4px solid var(--gold);background:rgba(245,197,66,.09);margin-bottom:22px;font-size:.95rem}
+.notice b{color:var(--gold2)}
+
+/* ---------- ingressos ---------- */
+.tick{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:30px}
+.pass{padding:26px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line);position:relative;transition:.22s;backdrop-filter:blur(6px)}
+.pass:hover{transform:translateY(-6px) scale(1.03);border-color:var(--gold);box-shadow:0 0 36px rgba(245,197,66,.3)}
+.pass.top{border:2px solid var(--gold);background:linear-gradient(170deg,rgba(245,197,66,.16),rgba(16,10,24,.85))}
+.pass .tag{position:absolute;top:-13px;right:16px;background:var(--pink);color:#fff;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;padding:5px 12px;border-radius:99px}
+.pass h3{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:.04em;color:var(--gold2)}
+.pass .pr{font-family:var(--display);font-size:2.4rem;color:#fff;line-height:1.2;margin:6px 0 10px}
+.pass .pr small{font-size:.9rem;color:var(--mut);font-family:var(--body)}
+.pass ul{list-style:none;color:var(--mut);font-size:.94rem}
+.pass li{padding:3px 0 3px 22px;position:relative}
+.pass li::before{content:"★";position:absolute;left:0;color:var(--gold);font-size:.8rem;top:6px}
+.buybox{text-align:center;padding:34px 20px;border-radius:22px;border:2px solid var(--gold);background:radial-gradient(ellipse at 50% 0,rgba(245,197,66,.2),rgba(16,10,24,.85));box-shadow:0 0 50px rgba(245,197,66,.2)}
+.buybox p{margin-bottom:18px;color:var(--gold2);font-family:var(--display);font-size:clamp(1.3rem,4vw,2rem);letter-spacing:.04em;text-transform:uppercase}
+
+/* ---------- mapa ---------- */
+.mapa{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+.mapbox{border-radius:20px;border:1px solid var(--line);background:rgba(10,6,18,.8);padding:10px;box-shadow:0 0 40px rgba(139,61,255,.18)}
+.mapbox svg{width:100%;height:auto;display:block}
+.z{cursor:pointer;transition:filter .2s,transform .2s;transform-box:fill-box;transform-origin:center}
+.z rect,.z path,.z ellipse{stroke:var(--gold);stroke-width:2;transition:fill .2s}
+.z:hover{filter:brightness(1.35) drop-shadow(0 0 8px rgba(245,197,66,.8))}
+.z.on rect,.z.on path,.z.on ellipse{stroke:#fff;stroke-width:3}
+.z.on{filter:drop-shadow(0 0 12px rgba(245,197,66,.95))}
+.z text{font-family:var(--display);fill:#fff;font-size:15px;letter-spacing:.06em;pointer-events:none;text-anchor:middle}
+.zinfo{padding:24px;border-radius:20px;background:var(--card);border:1px solid var(--line);position:sticky;top:90px}
+.zinfo h3{font-family:var(--display);font-weight:400;font-size:1.8rem;color:var(--gold2);letter-spacing:.04em;margin-bottom:6px}
+.zinfo p{color:var(--mut);margin-bottom:12px;font-size:.96rem}
+.zinfo .pr{font-family:var(--display);font-size:1.7rem;color:#fff;margin-bottom:14px}
+.leg{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.leg button{border:1px solid var(--line);background:rgba(10,6,18,.7);color:var(--gold2);border-radius:99px;padding:6px 12px;font-size:.78rem;cursor:pointer;transition:.18s}
+.leg button:hover,.leg button.on{background:var(--gold);color:#1a1000;transform:scale(1.06)}
+
+/* ---------- combos ---------- */
+.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.cb{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:.22s;position:relative;overflow:hidden}
+.cb::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,63,164,.35),transparent 70%)}
+.cb:hover{transform:translateY(-6px) scale(1.04);border-color:var(--gold);box-shadow:0 0 34px rgba(245,197,66,.28)}
+.cb .em{font-size:2rem}
+.cb h3{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:.04em;color:var(--gold2);margin:4px 0}
+.cb p{color:var(--mut);font-size:.9rem;min-height:3.2em}
+.cb .pr{font-family:var(--display);font-size:1.9rem;color:#fff;margin-top:8px}
+
+/* ---------- promoção ---------- */
+.promo{max-width:920px;margin:0 auto}
+.promo .btn{display:flex;margin:0 auto;width:fit-content}
+.steps{list-style:none;counter-reset:s;margin:18px 0 22px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:14px 16px;margin-bottom:10px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.steps li::before{content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:1.2rem;color:#1a1000;background:linear-gradient(180deg,#ffe58a,var(--gold))}
+
+/* ---------- galeria ---------- */
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gal figure{border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line);aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.12)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;background:linear-gradient(0deg,rgba(7,4,12,.92),transparent);font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
+
+/* ---------- organizador ---------- */
+.org{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:38px;align-items:center}
+.org .ph{border-radius:50% 50% 18px 18px/38% 38% 18px 18px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 0 8px rgba(245,197,66,.1),0 0 50px rgba(245,197,66,.28);aspect-ratio:1/1.05}
+.org .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.org h3{font-family:var(--display);font-weight:400;font-size:2rem;letter-spacing:.04em;color:#fff}
+.org .role{color:var(--pink);letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;font-weight:600;margin-bottom:12px}
+.org p{color:var(--mut);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.stats div{text-align:center;padding:14px 6px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-weight:400;font-size:1.9rem;color:var(--gold2)}
+.stats span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+
+/* ---------- faq ---------- */
+.faq details{border-radius:14px;background:var(--card);border:1px solid var(--line);margin-bottom:10px;overflow:hidden;transition:.2s}
+.faq details[open]{border-color:var(--gold)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:600;display:flex;justify-content:space-between;gap:12px;color:var(--gold2)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--display);font-size:1.5rem;line-height:1;color:var(--gold)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;color:var(--mut)}
+
+/* ---------- contato ---------- */
+.contato{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:26px}
+.cc{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:.2s}
+.cc:hover{transform:translateY(-4px);border-color:var(--gold)}
+.cc small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:6px}
+.cc strong{font-family:var(--display);font-weight:400;font-size:1.3rem;letter-spacing:.03em;color:var(--gold2);display:block;word-break:break-word}
+.cc a{text-decoration:none}
+.cc a:hover{text-decoration:underline}
+.local{padding:22px;border-radius:18px;border:1px dashed var(--gold);background:rgba(245,197,66,.07);margin-bottom:26px}
+.fim{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+
+footer{position:relative;padding:36px 20px calc(36px + 90px);text-align:center;background:rgba(5,3,9,.92);border-top:2px solid var(--gold);color:var(--mut);font-size:.85rem}
+footer img{height:70px;margin:0 auto 12px}
+footer b{color:var(--gold2)}
+
+/* ---------- música ---------- */
+#mus{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;width:54px;height:54px;border-radius:50%;border:2px solid var(--gold);background:rgba(10,6,18,.88);cursor:pointer;display:flex;align-items:flex-end;justify-content:center;gap:4px;padding:15px 0 14px;box-shadow:0 0 22px rgba(245,197,66,.4);transition:transform .18s}
+#mus:hover{transform:scale(1.12)}
+#mus i{display:block;width:5px;border-radius:3px;background:var(--gold);height:8px;animation:eq 0.9s ease-in-out infinite}
+#mus i:nth-child(2){animation-delay:.2s}#mus i:nth-child(3){animation-delay:.4s}#mus i:nth-child(4){animation-delay:.1s}
+#mus.off i{animation:none;height:4px;opacity:.5}
+#mus.off::after{content:"";position:absolute;left:9px;right:9px;top:50%;height:2px;background:var(--pink);transform:rotate(-40deg)}
+@keyframes eq{0%,100%{height:6px}50%{height:22px}}
+#wafix{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60}
+#wafix a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;box-shadow:0 0 24px rgba(37,211,102,.6);font-size:1.7rem;text-decoration:none;transition:.18s}
+#wafix a:hover{transform:scale(1.14)}
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;z-index:80;background:var(--gold);color:#1a1000;padding:12px 20px;border-radius:12px;font-weight:600;transition:.3s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;translate:0 38px;scale:.96;transition:opacity .8s,translate .8s cubic-bezier(.2,.8,.2,1),scale .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;translate:0 0;scale:1}
+
+/* ---------- intro ---------- */
+#intro{display:none;position:fixed;inset:0;z-index:100;background:#000;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;transition:opacity .9s,visibility .9s}
+html.intro-on #intro{display:flex}
+#intro.out{opacity:0;visibility:hidden}
+.iv-bg,.iv-full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.iv-bg{background:#000 url(img/poster.jpg) center/cover;filter:blur(26px) brightness(.45) saturate(1.3);transform:scale(1.25);transition:opacity 1s}
+#st1{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:opacity 1s}
+#st1 .fr{position:relative;width:min(94vw,calc(86vh*4/3));aspect-ratio:4/3;border-radius:16px;overflow:hidden;border:2px solid rgba(245,197,66,.65);box-shadow:0 0 0 6px rgba(245,197,66,.08),0 0 70px rgba(245,197,66,.35),0 30px 80px rgba(0,0,0,.8)}
+#st1 video{width:100%;height:100%;object-fit:cover;display:block}
+#intro.p2 #st1,#intro.p2 .iv-bg{opacity:0}
+#slides{position:absolute;inset:0;opacity:0;transition:opacity .8s;pointer-events:none}
+#intro.sl #slides{opacity:1}
+#intro.final #slides{filter:brightness(.3) blur(3px)}
+#slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s;transform:scale(1.02)}
+#slides img.on{opacity:1;animation:kb2 3.2s ease-out forwards}
+@keyframes kb2{from{transform:scale(1.02)}to{transform:scale(1.16)}}
+#v2{opacity:0;transition:opacity 1s,filter 1s}
+#intro.p2 #v2{opacity:1}
+#intro.final #v2{filter:brightness(.3) blur(3px);transform:scale(1.04)}
+#intro.final #st1{opacity:0}
+#intro .vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.6));pointer-events:none}
+#pular{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px;z-index:6;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.5);color:#fff;font-family:var(--display);letter-spacing:.14em;font-size:.85rem;padding:10px 16px;border-radius:99px;cursor:pointer;transition:.18s;backdrop-filter:blur(4px)}
+#pular:hover{background:var(--gold);color:#1a1000;border-color:var(--gold);transform:scale(1.08)}
+#intro.final #pular{display:none}
+#gate{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:20px;background:rgba(0,0,0,.55);backdrop-filter:blur(3px)}
+#intro.gate-on #gate{display:flex}
+#gate img{width:min(80vw,460px);filter:drop-shadow(0 0 30px rgba(245,197,66,.65));animation:float 4s ease-in-out infinite}
+#gate small{letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:#fff;opacity:.85}
+#comecar{font-size:1.3rem;padding:20px 34px}
+#fin{position:relative;z-index:3;text-align:center;padding:20px;opacity:0;visibility:hidden;transform:scale(.7);transition:opacity 1s .2s,transform 1.2s cubic-bezier(.2,1.2,.3,1) .2s,visibility 0s 1.4s}
+#intro.final #fin{opacity:1;visibility:visible;transform:scale(1);transition:opacity 1s .2s,transform 1.2s cubic-bezier(.2,1.2,.3,1) .2s,visibility 0s}
+#fin .bv{font-family:var(--display);letter-spacing:.34em;font-size:clamp(.95rem,3.4vw,1.35rem);color:var(--gold2);text-transform:uppercase;margin-bottom:6px;text-shadow:0 0 18px rgba(245,197,66,.7)}
+#fin img{width:min(86vw,560px);margin:0 auto 14px;filter:drop-shadow(0 0 30px rgba(245,197,66,.7));animation:float 4s ease-in-out infinite}
+#fin .ag{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:#fff;margin-bottom:22px}
+#fin .ag b{color:var(--pink)}
+#entrar{font-size:1.35rem;padding:20px 38px}
+
+@media(max-width:820px){
+  body{font-size:16px}
+  section{padding:64px 16px}
+  .org,.mapa{grid-template-columns:1fr}
+  .org .ph{max-width:300px;margin:0 auto}
+  .zinfo{position:static}
+  .topo .lg{height:40px}
+  .count div{min-width:62px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<audio id="musica" src="media/trilha.mp3" loop preload="auto"></audio>
+
+<!-- ================= FUNDO ================= -->
+<div id="fundo"></div>
+<canvas id="luzes"></canvas>
+
+<!-- ================= SITE ================= -->
+<div id="site">
+
+<header class="topo">
+  <div class="in">
+    <a href="#inicio" aria-label="Início"><img class="lg" src="img/logo.png" alt="Quartita da Pampulha"></a>
+    <nav>
+      <a href="#festa">Próxima festa</a>
+      <a href="#promo">Promoção</a>
+      <a href="#ingressos" class="cta">Ingressos</a>
+      <a href="#mapa">Camarotes</a>
+      <a href="#combos">Combos</a>
+      <a href="#quem">Quem somos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="bg"></div>
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="A Original Quartita da Pampulha - 10 anos">
+    <h1 class="sub">Toda quarta-feira · Pampulha · BH</h1>
+    <p class="t">A festa que há 10 anos faz Belo Horizonte inteira subir na quarta. Line-up de peso, estrutura de mansão e copão na mão.</p>
+    <div class="count-t" id="cT">Próxima festa começa em</div>
+    <div class="count" id="count">
+      <div><b id="cd">00</b><span>dias</span></div>
+      <div><b id="ch">00</b><span>horas</span></div>
+      <div><b id="cm">00</b><span>min</span></div>
+      <div><b id="cs">00</b><span>seg</span></div>
+    </div>
+    <div class="btns">
+      <a class="btn xl pulse" data-ingresso href="#ingressos">🎟️ Comprar ingresso com desconto</a>
+      <a class="btn alt" href="#festa">Ver próxima festa</a>
+    </div>
+    <div class="chips">
+      <span class="chip">10 anos de história</span>
+      <span class="chip">Toda quarta</span>
+      <span class="chip red">+18 · documento com foto</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRÓXIMA FESTA -->
+<section id="festa" class="veil">
+  <div class="wrap">
+    <div class="kicker rv">Próxima festa</div>
+    <h2 class="rv">Quarta que vai marcar</h2>
+    <p class="lead rv">Três DJs confirmados, clima de mansão e a energia de sempre. Garanta seu ingresso antes que o lote vire.</p>
+    <div class="banner rv"><img src="img/flyer.jpg" alt="Flyer da próxima festa: DJ Brenin BHZ, DJ Manchinha e DJ Sergiin"></div>
+    <div class="evinfo rv">
+      <div class="faixa">
+        <div class="it"><small>Data</small><strong id="evData">02 de dezembro</strong></div>
+        <div class="it"><small>A partir das</small><strong id="evHora">22h</strong></div>
+        <div class="it"><small>Local</small><strong>Mansão na Pampulha</strong></div>
+      </div>
+      <div class="lineup">
+        <div class="dj"><small>1º confirmado</small><b>DJ Brenin BHZ</b></div>
+        <div class="dj"><small>2º confirmado</small><b>DJ Manchinha</b></div>
+        <div class="dj"><small>3º confirmado</small><b>DJ Sergiin</b></div>
+      </div>
+      <div class="notice"><b>TODOS OFF</b> (consulte condições). <b>Autorizada a entrada de 1 destilado.</b> Entrada somente para maiores de 18 anos.</div>
+      <a class="btn xl pulse" data-ingresso href="#ingressos">🎟️ Quero meu ingresso</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section id="promo" class="veil">
+  <div class="wrap">
+    <div class="kicker rv">Promoção</div>
+    <h2 class="rv">Postou = Ganhou copão</h2>
+    <p class="lead rv">Válido para todos, homens e mulheres. É só seguir os 3 passos:</p>
+    <div class="banner rv"><img src="img/promo.jpg" alt="Promoção Postou = Ganhou Copão" loading="lazy"></div>
+    <div class="promo rv">
+      <ol class="steps">
+        <li><span><b>Poste o flyer principal</b> da festa nos seus stories. Obrigatório.</span></li>
+        <li><span><b>Marque @quartitadapampulhaofc</b> na publicação.</span></li>
+        <li><span><b>Na portaria, escolha seu copão:</b> whisky ou gin.</span></li>
+      </ol>
+      <a class="btn" href="https://instagram.com/quartitadapampulhaofc" target="_blank" rel="noopener">Abrir o Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- INGRESSOS -->
+<section id="ingressos">
+  <div class="wrap">
+    <div class="kicker rv">Ingressos</div>
+    <h2 class="rv">Compre com desconto</h2>
+    <p class="lead rv">Compra 100% online pela Simpla, com QR Code no seu celular. Sem fila, sem estresse.</p>
+    <div class="tick rv">
+      <div class="pass"><h3>Pista</h3><div class="pr">R$ 30 <small>a partir de</small></div>
+        <ul><li>Acesso à pista e áreas comuns</li><li>Copão pela promoção Postou = Ganhou</li><li>Line-up completo</li></ul></div>
+      <div class="pass top"><span class="tag">Mais vendido</span><h3>Pista + Copão</h3><div class="pr">R$ 50 <small>a partir de</small></div>
+        <ul><li>Tudo da pista</li><li>Copão da casa incluso</li><li>Entrada prioritária</li></ul></div>
+      <div class="pass"><h3>Camarote / Lounge</h3><div class="pr">R$ 600 <small>mesa p/ 6</small></div>
+        <ul><li>Área reservada e vista do palco</li><li>Atendimento exclusivo</li><li>Reserve pelo WhatsApp</li></ul></div>
+    </div>
+    <div class="buybox rv">
+      <p>Clique e compre seu ingresso aqui com desconto</p>
+      <a class="btn xl pulse" data-ingresso href="#ingressos">🎟️ Comprar agora na Simpla</a>
+      <div class="demo">Valores ilustrativos. Os preços oficiais aparecem na página da Simpla.</div>
+    </div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="mapa" class="veil">
+  <div class="wrap">
+    <div class="kicker rv">Mapa da festa</div>
+    <h2 class="rv">Escolha seu lugar</h2>
+    <p class="lead rv">Toque em cada área para ver detalhes. Camarotes e lounge são reservados pelo WhatsApp.</p>
+    <div class="mapa rv">
+      <div class="mapbox">
+        <svg viewBox="0 0 800 560" role="img" aria-label="Mapa ilustrativo da festa">
+          <defs>
+            <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1366"/><stop offset="1" stop-color="#1a0a30"/></linearGradient>
+            <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4a08"/><stop offset="1" stop-color="#2e2003"/></linearGradient>
+            <linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b6a9a"/><stop offset="1" stop-color="#083a5c"/></linearGradient>
+            <linearGradient id="gm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1056"/><stop offset="1" stop-color="#3a0a2c"/></linearGradient>
+          </defs>
+          <rect x="6" y="6" width="788" height="548" rx="22" fill="#0b0613" stroke="#f5c542" stroke-opacity=".4" stroke-width="2" stroke-dasharray="8 8"/>
+          <g class="z" data-z="palco"><rect x="250" y="24" width="300" height="70" rx="12" fill="url(#gm)"/><text x="400" y="66">PALCO · DJ</text></g>
+          <g class="z" data-z="pista"><rect x="215" y="112" width="370" height="250" rx="16" fill="url(#gp)"/><text x="400" y="244">PISTA</text></g>
+          <g class="z" data-z="camE"><rect x="24" y="112" width="170" height="250" rx="14" fill="url(#gg)"/><text x="109" y="244">CAMAROTES</text></g>
+          <g class="z" data-z="camD"><rect x="606" y="112" width="170" height="250" rx="14" fill="url(#gg)"/><text x="691" y="244">CAMAROTES</text></g>
+          <g class="z" data-z="lounge"><rect x="606" y="380" width="170" height="150" rx="14" fill="url(#gm)"/><text x="691" y="460">LOUNGE VIP</text></g>
+          <g class="z" data-z="piscina"><rect x="24" y="380" width="200" height="150" rx="40" fill="url(#gw)"/><text x="124" y="460">PISCINA</text></g>
+          <g class="z" data-z="bar"><rect x="244" y="380" width="150" height="70" rx="12" fill="url(#gg)"/><text x="319" y="422">BAR</text></g>
+          <g class="z" data-z="wc"><rect x="412" y="380" width="174" height="70" rx="12" fill="#241638"/><text x="499" y="422">BANHEIROS</text></g>
+          <g class="z" data-z="portaria"><rect x="290" y="470" width="220" height="60" rx="12" fill="#142a1a"/><text x="400" y="507">PORTARIA</text></g>
+          <g fill="#f5c542" fill-opacity=".55" font-family="Anton,sans-serif" font-size="11" text-anchor="middle"><text x="400" y="548">Mapa ilustrativo, sem escala</text></g>
+        </svg>
+        <div class="leg" id="leg"></div>
+      </div>
+      <div class="zinfo" id="zinfo">
+        <h3 id="zN">Pista</h3>
+        <p id="zD"></p>
+        <div class="pr" id="zP"></div>
+        <a class="btn wa" id="zB" href="#" target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="demo rv">Mapa e valores ilustrativos. Disposição final conforme a estrutura da festa.</div>
+  </div>
+</section>
+
+<!-- COMBOS -->
+<section id="combos">
+  <div class="wrap">
+    <div class="kicker rv">Bebidas</div>
+    <h2 class="rv">Combos da casa</h2>
+    <p class="lead rv">Chegou com a galera? Fecha o combo e economiza. Pedido no bar ou direto no seu camarote.</p>
+    <div class="combos">
+      <div class="cb rv"><div class="em">⚡</div><h3>Combo Energético</h3><p>1 vodka 1L + 4 energéticos + gelo de coco</p><div class="pr">R$ 250</div></div>
+      <div class="cb rv"><div class="em">🥃</div><h3>Combo Whisky</h3><p>1 whisky 1L + 6 energéticos + gelo e copos</p><div class="pr">R$ 480</div></div>
+      <div class="cb rv"><div class="em">🍋</div><h3>Combo Gin</h3><p>1 gin 1L + 4 tônicas + limão e gelo</p><div class="pr">R$ 320</div></div>
+      <div class="cb rv"><div class="em">🍹</div><h3>Copão da Casa</h3><p>O famoso copão Quartita, whisky ou gin</p><div class="pr">R$ 25</div></div>
+      <div class="cb rv"><div class="em">🍺</div><h3>Balde de Cerveja</h3><p>6 long necks bem geladas</p><div class="pr">R$ 90</div></div>
+    </div>
+    <div class="demo rv">Valores demonstrativos, sujeitos a alteração. Bebida alcoólica somente para maiores de 18 anos.</div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="noite">
+  <div class="wrap">
+    <div class="kicker rv">A experiência</div>
+    <h2 class="rv">Do portão à pista</h2>
+    <p class="lead rv">Recepção de primeira, bar completo e uma pista que não para até o fim.</p>
+    <div class="gal">
+      <figure class="rv"><img src="img/noite-1.jpg" alt="Recepção na portaria" loading="lazy"><figcaption>Recepção na portaria</figcaption></figure>
+      <figure class="rv"><img src="img/noite-2.jpg" alt="Bar e copões" loading="lazy"><figcaption>Bar e copões</figcaption></figure>
+      <figure class="rv"><img src="img/noite-3.jpg" alt="Pista lotada" loading="lazy"><figcaption>Pista lotada</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM SOMOS -->
+<section id="quem" class="veil">
+  <div class="wrap">
+    <div class="org">
+      <div class="ph rv"><img src="img/organizador.jpg" alt="João Silva, organizador" loading="lazy"></div>
+      <div class="rv">
+        <div class="kicker">Quem somos</div>
+        <h2>João Silva</h2>
+        <div class="role">Organizador · A Original Quartita da Pampulha</div>
+        <p>Insira sua biografia aqui. Conte como a Quartita nasceu, o que você quer entregar para o público a cada quarta e por que a festa chegou aos 10 anos.</p>
+        <p>Insira aqui a sua missão: música boa, segurança, bom atendimento e uma noite para ninguém esquecer.</p>
+        <div class="stats">
+          <div><b>10</b><span>anos</span></div>
+          <div><b>Toda</b><span>quarta-feira</span></div>
+          <div><b>+18</b><span>público</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap faq">
+    <div class="kicker rv">Informações</div>
+    <h2 class="rv">Tire suas dúvidas</h2>
+    <p class="lead rv">Tudo o que você precisa saber antes de ir.</p>
+    <div class="rv">
+      <details open><summary>Qual a idade mínima?</summary><p>A festa é exclusiva para maiores de 18 anos. É obrigatório apresentar documento oficial com foto na portaria.</p></details>
+      <details><summary>Que dia e horário acontece?</summary><p>Toda quarta-feira. O horário de abertura da próxima festa está na seção "Próxima festa" e no contador do topo da página.</p></details>
+      <details><summary>Onde é o local?</summary><p>Mansão na Pampulha, Belo Horizonte. O endereço completo é enviado por WhatsApp após a compra do ingresso ou reserva.</p></details>
+      <details><summary>Posso levar bebida?</summary><p>Está autorizada a entrada de 1 destilado por pessoa, conforme o flyer da festa. Consulte as condições com a organização.</p></details>
+      <details><summary>Como funciona a promoção do copão?</summary><p>Poste o flyer principal, marque @quartitadapampulhaofc e escolha seu copão (whisky ou gin) na portaria.</p></details>
+      <details><summary>Como compro o ingresso?</summary><p>Pelo botão "Comprar ingresso com desconto", direto na Simpla. O ingresso chega com QR Code no seu celular.</p></details>
+      <details><summary>Como reservo camarote ou lounge?</summary><p>Toque na área desejada no mapa e use o botão de WhatsApp. A equipe confirma disponibilidade e valores.</p></details>
+      <details><summary>Tem estacionamento ou segurança?</summary><p>Consulte a organização sobre estacionamento. Recomendamos usar aplicativo de transporte. Equipe de segurança e portaria em todas as edições.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="veil">
+  <div class="wrap">
+    <div class="kicker rv">Contato</div>
+    <h2 class="rv">Fale com a gente</h2>
+    <p class="lead rv">Reservas de camarote, aniversários, parcerias e dúvidas.</p>
+    <div class="contato rv">
+      <div class="cc"><small>WhatsApp · João Silva</small><strong><a data-wa="5531991822372" href="#" target="_blank" rel="noopener">(31) 99182-2372</a></strong></div>
+      <div class="cc"><small>WhatsApp · Dani Luz</small><strong><a data-wa="5531986379876" href="#" target="_blank" rel="noopener">(31) 98637-9876</a></strong></div>
+      <div class="cc"><small>E-mail</small><strong><a href="mailto:contato@quartitadapampulha.com.br">contato@quartitadapampulha.com.br</a></strong></div>
+      <div class="cc"><small>Instagram</small><strong><a href="https://instagram.com/quartitadapampulhaofc" target="_blank" rel="noopener">@quartitadapampulhaofc</a></strong></div>
+    </div>
+    <div class="local rv"><b style="color:var(--gold2)">📍 Local:</b> Mansão na Pampulha, Belo Horizonte, MG.
+      <a href="https://www.google.com/maps/search/?api=1&query=Pampulha+Belo+Horizonte" target="_blank" rel="noopener" style="color:var(--gold2)">Ver região no mapa</a></div>
+    <div class="fim rv">
+      <a class="btn wa xl" data-wa="5531991822372" href="#" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+      <a class="btn xl pulse" data-ingresso href="#ingressos">🎟️ Comprar ingresso</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo.png" alt="Quartita da Pampulha">
+  <p><b>A Original Quartita da Pampulha</b> · Toda quarta-feira · Belo Horizonte, MG</p>
+  <p>Proibida a venda e o consumo de bebida alcoólica para menores de 18 anos. Beba com moderação.</p>
+  <p style="margin-top:10px;opacity:.7">Site criado por CS Sites</p>
+</footer>
+
+</div><!-- /site -->
+
+<button id="mus" class="off" type="button" aria-label="Ligar ou desligar a música"><i></i><i></i><i></i><i></i></button>
+<div id="wafix"><a data-wa="5531991822372" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a></div>
+<div id="toast"></div>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÕES (edite aqui)
+   ===================================================================== */
+var LINK_INGRESSO = "";            /* COLE AQUI o link do ingresso na Simpla, entre aspas. Ex.: "https://simpla..." */
+var PROXIMA_FESTA = "2026-12-02T22:00:00-03:00"; /* data/hora da próxima festa (horário de Brasília) */
+var MSG_WA = "Olá! Vi o site da Quartita da Pampulha e quero informações.";
+
+/* =====================================================================
+   NÚCLEO
+   ===================================================================== */
+window.__qOk = true;
+var $ = function(s,r){return (r||document).querySelector(s)};
+var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},3200)}
+
+/* links de ingresso e WhatsApp */
+function waLink(n,msg){return 'https://wa.me/'+n+'?text='+encodeURIComponent(msg||MSG_WA)}
+$$('[data-wa]').forEach(function(a){a.href=waLink(a.dataset.wa)});
+$$('[data-ingresso]').forEach(function(a){
+  if(LINK_INGRESSO){a.href=LINK_INGRESSO;a.target='_blank';a.rel='noopener'}
+  else if(a.getAttribute('href')==='#ingressos' && !a.closest('#ingressos') && !a.closest('.buybox')){/* leva para a seção */}
+  else{a.addEventListener('click',function(e){e.preventDefault();toast('Link de ingressos em breve. Chame no WhatsApp para garantir o seu!')})}
+});
+
+/* reveal */
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  $$('.rv').forEach(function(el){io.observe(el)});
+}else{$$('.rv').forEach(function(el){el.classList.add('in')})}
+
+/* =====================================================================
+   CONTAGEM REGRESSIVA (se passar, vai para a próxima quarta 22h)
+   ===================================================================== */
+var alvo=new Date(PROXIMA_FESTA).getTime();
+function proxQuarta(){
+  var d=new Date(), br=new Date(d.getTime()-3*3600*1000); /* "relógio" de Brasília em UTC */
+  var add=(3-br.getUTCDay()+7)%7;
+  var t=Date.UTC(br.getUTCFullYear(),br.getUTCMonth(),br.getUTCDate()+add,22+3,0,0);
+  if(t<=d.getTime()) t+=7*864e5;
+  return t;
+}
+function tick(){
+  var now=Date.now(), a=alvo;
+  if(isNaN(a)||a<now-4*3600*1000){a=proxQuarta()}
+  var ms=a-now;
+  if(ms<0){$('#cT').textContent='A festa está rolando agora!';ms=0}
+  var s=Math.floor(ms/1000);
+  $('#cd').textContent=String(Math.floor(s/86400)).padStart(2,'0');
+  $('#ch').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+  $('#cm').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+  $('#cs').textContent=String(s%60).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+
+/* =====================================================================
+   MAPA INTERATIVO (valores ilustrativos)
+   ===================================================================== */
+var ZONAS={
+ palco:{n:'Palco · DJ',d:'Palco principal com som e iluminação profissional. Line-up completo da noite.',p:'Visível de toda a pista',r:false},
+ pista:{n:'Pista',d:'Área principal, com o melhor som e a energia da festa. Acesso com o ingresso de pista.',p:'A partir de R$ 30',r:false},
+ camE:{n:'Camarote Esquerdo',d:'Mesas para 6 pessoas, vista privilegiada do palco e atendimento exclusivo.',p:'R$ 600 · mesa para 6',r:true},
+ camD:{n:'Camarote Direito',d:'Mesas para 6 pessoas, vista privilegiada do palco e atendimento exclusivo.',p:'R$ 600 · mesa para 6',r:true},
+ lounge:{n:'Lounge VIP',d:'Área reservada com sofás, mais conforto e espaço para o seu grupo relaxar entre uma música e outra.',p:'R$ 900 · mesa para 8',r:true},
+ piscina:{n:'Área da Piscina',d:'Ambiente ao ar livre com clima de mansão. Ótimo para curtir e tirar foto.',p:'Incluso no ingresso',r:false},
+ bar:{n:'Bar',d:'Bar completo com copões, combos, cervejas e drinks. Pague no cartão ou Pix.',p:'Copão a partir de R$ 25',r:false},
+ wc:{n:'Banheiros',d:'Banheiros masculino e feminino com equipe de limpeza durante toda a festa.',p:'Gratuito',r:false},
+ portaria:{n:'Portaria',d:'Apresente documento oficial com foto e o QR Code do ingresso. Entrada somente para maiores de 18 anos.',p:'Chegue cedo, evite fila',r:false}
+};
+var leg=$('#leg');
+Object.keys(ZONAS).forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=ZONAS[k].n;b.dataset.k=k;leg.appendChild(b);b.addEventListener('click',function(){selZ(k)})});
+function selZ(k){
+  var z=ZONAS[k];$('#zN').textContent=z.n;$('#zD').textContent=z.d;$('#zP').textContent=z.p;
+  var b=$('#zB');
+  if(z.r){b.style.display='inline-flex';b.href=waLink('5531991822372','Olá! Quero reservar: '+z.n+' (Quartita da Pampulha).')}else{b.style.display='none'}
+  $$('.z').forEach(function(g){g.classList.toggle('on',g.dataset.z===k)});
+  $$('button',leg).forEach(function(x){x.classList.toggle('on',x.dataset.k===k)});
+}
+$$('.z').forEach(function(g){g.addEventListener('click',function(){selZ(g.dataset.z)})});
+selZ('camE');
+
+/* =====================================================================
+   FUNDO: LUZES DE BALADA + PESSOAS PASSANDO (reage ao scroll)
+   ===================================================================== */
+(function(){
+  var c=$('#luzes'),x=c.getContext('2d'),fundo=$('#fundo');
+  var W,H,dpr=Math.min(window.devicePixelRatio||1,1.5);
+  var mobile=Math.min(innerWidth,innerHeight)<700;
+  var cores=['255,200,60','180,70,255','255,60,160','255,170,40','120,90,255','255,220,120'];
+  var beams=[],bokeh=[],haze=[],walk=[];
+  var sy=0,lastY=0,vel=0,scrollPos=0,t0=performance.now(),flash=0,nextFlash=4;
+
+  function novoWalker(w,inicio){
+    var d=Math.random();               /* 0 = longe, 1 = perto */
+    var dir=Math.random()<.5?-1:1;
+    return {d:d,dir:dir,s:.55+d*.85,sp:(22+Math.random()*26)*(.5+d*.8),ph:Math.random()*6.28,
+            x:inicio?Math.random()*(W+200)-100:(dir>0?-120:W+120),arm:Math.random()<.5,
+            col:cores[(Math.random()*cores.length)|0],alt:.92+Math.random()*.16}
+  }
+  function resize(){
+    W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    var nb=mobile?5:8;beams=[];
+    for(var i=0;i<nb;i++){beams.push({x:(i+.5)/nb,base:(Math.random()-.5)*.5,amp:.35+Math.random()*.35,sp:.35+Math.random()*.55,ph:Math.random()*6.28,col:cores[i%cores.length],w:.06+Math.random()*.05})}
+    bokeh=[];var nk=mobile?16:30;
+    for(i=0;i<nk;i++)bokeh.push({x:Math.random(),y:Math.random(),r:6+Math.random()*26,sp:.01+Math.random()*.03,col:cores[i%cores.length],a:.05+Math.random()*.12,z:.3+Math.random()});
+    haze=[];for(i=0;i<5;i++)haze.push({x:Math.random(),y:.25+Math.random()*.6,r:.35+Math.random()*.3,sp:.02+Math.random()*.03,ph:Math.random()*6.28,col:cores[(i*2)%cores.length]});
+    walk=[];var nw=mobile?7:13;for(i=0;i<nw;i++)walk.push(novoWalker(W,true));
+    walk.sort(function(a,b){return a.d-b.d});
+  }
+  resize();addEventListener('resize',resize);
+
+  function pessoa(w,t,gy,boost){
+    var s=w.s,cx=w.x,sw=Math.sin(t*(5+w.sp*.06)+w.ph);
+    var bob=Math.abs(sw)*2.2*s;
+    var hy=gy-44*s*w.alt-bob;                       /* quadril */
+    x.lineCap='round';x.lineJoin='round';
+    /* pernas */
+    x.lineWidth=8*s;
+    x.beginPath();x.moveTo(cx-3*s,hy);x.lineTo(cx-3*s+sw*13*s,gy);x.moveTo(cx+3*s,hy);x.lineTo(cx+3*s-sw*13*s,gy);x.stroke();
+    /* tronco */
+    x.lineWidth=22*s;x.beginPath();x.moveTo(cx,hy-2*s);x.lineTo(cx,hy-34*s*w.alt);x.stroke();
+    /* braços */
+    x.lineWidth=6*s;var sh=hy-32*s*w.alt;
+    x.beginPath();
+    if(w.arm){x.moveTo(cx+9*s,sh);x.lineTo(cx+(16+Math.sin(t*3+w.ph)*6)*s,sh-30*s);x.moveTo(cx-9*s,sh);x.lineTo(cx-12*s-sw*5*s,sh+22*s)}
+    else{x.moveTo(cx+9*s,sh);x.lineTo(cx+11*s+sw*8*s,sh+22*s);x.moveTo(cx-9*s,sh);x.lineTo(cx-11*s-sw*8*s,sh+22*s)}
+    x.stroke();
+    /* cabeça */
+    x.beginPath();x.arc(cx+w.dir*1.5*s,sh-14*s,9.5*s,0,6.283);x.fill();
+  }
+
+  function draw(now){
+    var t=(now-t0)/1000;
+    sy=window.scrollY||0;var dy=sy-lastY;lastY=sy;
+    vel+=(dy-vel)*.12; scrollPos+=dy;
+    var boost=Math.min(Math.abs(vel)/18,3);
+    /* parallax do fundo realista */
+    fundo.style.transform='translate3d(0,'+(-(sy*.06)%80)+'px,0) scale('+(1.04+Math.sin(t*.15)*.02)+')';
+    x.clearRect(0,0,W,H);
+
+    x.globalCompositeOperation='lighter';
+    /* fumaça colorida (haze) */
+    for(var i=0;i<haze.length;i++){
+      var h=haze[i];var hx=(h.x+Math.sin(t*h.sp+h.ph)*.18)*W,hy=h.y*H+Math.cos(t*h.sp*1.3+h.ph)*40-scrollPos*.05%60;
+      var hr=h.r*Math.max(W,H)*.55;
+      var hg=x.createRadialGradient(hx,hy,0,hx,hy,hr);hg.addColorStop(0,'rgba('+h.col+',.085)');hg.addColorStop(1,'rgba('+h.col+',0)');
+      x.fillStyle=hg;x.fillRect(hx-hr,hy-hr,hr*2,hr*2);
+    }
+    /* feixes de luz */
+    for(i=0;i<beams.length;i++){
+      var b=beams[i];
+      var ang=Math.PI/2+b.base+Math.sin(t*b.sp*(1+boost*.8)+b.ph)*b.amp+Math.sin(scrollPos*.0016+b.ph)*.5;
+      var ox=b.x*W+Math.sin(t*.2+b.ph)*W*.04, oy=-20;
+      var len=H*1.5,w=b.w*(1+boost*.25);
+      /* feixe largo suave + núcleo fino */
+      for(var k=0;k<2;k++){
+        var ww=k?w*.35:w*1.5, al=(k?.34:.14)+boost*.05;
+        var x1=ox+Math.cos(ang-ww)*len,y1=oy+Math.sin(ang-ww)*len,x2=ox+Math.cos(ang+ww)*len,y2=oy+Math.sin(ang+ww)*len;
+        var gr=x.createLinearGradient(ox,oy,ox+Math.cos(ang)*len,oy+Math.sin(ang)*len);
+        gr.addColorStop(0,'rgba('+b.col+','+al+')');gr.addColorStop(.55,'rgba('+b.col+','+al*.35+')');gr.addColorStop(1,'rgba('+b.col+',0)');
+        x.fillStyle=gr;x.beginPath();x.moveTo(ox,oy);x.lineTo(x1,y1);x.lineTo(x2,y2);x.closePath();x.fill();
+      }
+      /* ponto de luz (refletor) */
+      var rg=x.createRadialGradient(ox,0,0,ox,0,70);rg.addColorStop(0,'rgba(255,255,255,.55)');rg.addColorStop(.25,'rgba('+b.col+',.5)');rg.addColorStop(1,'rgba('+b.col+',0)');
+      x.fillStyle=rg;x.fillRect(ox-70,0,140,70);
+    }
+    /* bokeh */
+    for(i=0;i<bokeh.length;i++){
+      var q=bokeh[i];
+      var px=((q.x*W+Math.sin(t*q.sp*6+i)*30)%W+W)%W;
+      var py=(((q.y*H-scrollPos*.25*q.z-t*q.sp*H*.4)%H)+H)%H;
+      var rr=q.r*(1+boost*.2);
+      var rg2=x.createRadialGradient(px,py,0,px,py,rr);rg2.addColorStop(0,'rgba('+q.col+','+(q.a*1.6)+')');rg2.addColorStop(1,'rgba('+q.col+',0)');
+      x.fillStyle=rg2;x.beginPath();x.arc(px,py,rr,0,6.283);x.fill();
+    }
+    /* flash de strobo ocasional */
+    if(t>nextFlash){flash=1;nextFlash=t+5+Math.random()*7}
+    if(flash>0){x.fillStyle='rgba(255,240,220,'+(flash*.07)+')';x.fillRect(0,0,W,H);flash-=.09}
+    x.globalCompositeOperation='source-over';
+
+    /* chão iluminado */
+    var fl=x.createLinearGradient(0,H-170,0,H);fl.addColorStop(0,'rgba(255,60,160,0)');fl.addColorStop(1,'rgba(255,60,160,.16)');
+    x.fillStyle=fl;x.fillRect(0,H-170,W,170);
+
+    /* pessoas passando: longe -> perto; o scroll empurra todo mundo */
+    var dt=1/60;
+    for(i=0;i<walk.length;i++){
+      var w2=walk[i];
+      w2.x+=w2.dir*w2.sp*dt*(1+boost*.6)-vel*.04*w2.d*(w2.d+.4);
+      if((w2.dir>0&&w2.x>W+130)||(w2.dir<0&&w2.x<-130)||w2.x>W+400||w2.x<-400){walk[i]=novoWalker(W,false);continue}
+      var gy=H-4-(1-w2.d)*46+ (w2.d>.6?6:0);
+      x.fillStyle='rgba('+(4+Math.round((1-w2.d)*14))+','+(2+Math.round((1-w2.d)*6))+','+(8+Math.round((1-w2.d)*22))+','+(.55+w2.d*.43)+')';
+      x.strokeStyle=x.fillStyle;
+      pessoa(w2,t,gy,boost);
+      /* luz de contorno colorida */
+      x.save();x.globalCompositeOperation='lighter';x.strokeStyle='rgba('+w2.col+','+(.07+w2.d*.1)+')';x.fillStyle=x.strokeStyle;
+      x.translate(-w2.dir*1.6*w2.s,0);pessoa(w2,t,gy,boost);x.restore();
+    }
+    if(!reduced)requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+  if(reduced)draw(performance.now());
+})();
+
+/* =====================================================================
+   MÚSICA
+   ===================================================================== */
+var mus=$('#musica'),btnM=$('#mus'),musOn=false,fadeT;
+function fadeTo(v,ms){clearInterval(fadeT);var s=mus.volume,st=0,n=Math.max(1,ms/50);fadeT=setInterval(function(){st++;mus.volume=Math.max(0,Math.min(1,s+(v-s)*st/n));if(st>=n){clearInterval(fadeT);if(v===0)mus.pause()}},50)}
+/* devolve uma Promise: resolve se o som realmente tocou */
+function musicaOn(){
+  if(musOn)return Promise.resolve(true);
+  mus.volume=0;
+  var p;try{p=mus.play()}catch(e){return Promise.resolve(false)}
+  if(!p||!p.then){musOn=true;btnM.classList.remove('off');fadeTo(.85,1500);return Promise.resolve(true)}
+  return p.then(function(){musOn=true;btnM.classList.remove('off');fadeTo(.85,1500);return true}).catch(function(){return false});
+}
+function musicaOff(){musOn=false;btnM.classList.add('off');fadeTo(0,500)}
+btnM.addEventListener('click',function(){window.__musicaManual=true;musOn?musicaOff():musicaOn()});
+/* se o navegador bloqueou o som, o primeiro toque em qualquer lugar liga */
+
+
+</script>
+<script>
+if(self!==top){
+document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(h&&h.charAt(0)!=="#"){e.preventDefault();e.stopPropagation();var t=document.getElementById("demoToast");if(!t){t=document.createElement("div");t.id="demoToast";t.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;background:#19A7E8;color:#04101f;font:600 15px system-ui,sans-serif;padding:12px 18px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:opacity .3s";document.body.appendChild(t)}t.textContent="Demonstração: os links externos ficam desativados aqui";t.style.opacity=1;clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity=0},2200)}},true);
+}
+addEventListener("load",function(){[].forEach.call(document.images,function(i){if(i.complete&&!i.naturalWidth)i.style.visibility="hidden"})});
+</script>
+</body>
+</html>

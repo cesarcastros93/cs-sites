@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<script>document.addEventListener("error",function(e){var el=e.target;if(el&&el.tagName==="IMG")el.style.visibility="hidden"},true);</script>
+<meta charset="utf-8">
+<title>Nerd Gainz · Bleach, Games e Cultura Geek</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Nerd Gainz: críticas, teorias e reviews de Bleach, animes e games. Notícias do mundo geek e loja com camisetas, figures e Funko Pop selecionados.">
+<meta name="theme-color" content="#0a0708">
+<meta property="og:title" content="Nerd Gainz · Bleach, Games e Cultura Geek">
+<meta property="og:image" content="img/logo.png">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add('intro-on');
+setTimeout(function(){ if(!window.__ngOk) document.documentElement.classList.remove('intro-on'); },4500);
+</script>
+<style>
+:root{
+  --bg:#0a0708; --bg2:#140c0c; --or:#ff9f1c; --or2:#ffc24a; --red:#e0431b; --blue:#4fc3ff; --white:#f6f1ea;
+  --txt:#f1ebe4; --mut:#b3a79c; --card:rgba(24,15,14,.78); --line:rgba(255,159,28,.32);
+  --display:'Bebas Neue','Impact','Arial Narrow',sans-serif; --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+html.intro-on,html.intro-on body{overflow:hidden}
+body{background:var(--bg);color:var(--txt);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font-family:inherit}
+
+/* ---------- fundo: reiatsu ---------- */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#site{position:relative;z-index:1;overflow-x:clip}
+section{position:relative;padding:86px 20px}
+.wrap{max-width:1160px;margin:0 auto}
+.kicker{font-family:var(--display);letter-spacing:.3em;font-size:1rem;color:var(--blue);text-shadow:0 0 14px rgba(79,195,255,.6);margin-bottom:6px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,7vw,4.4rem);line-height:.95;letter-spacing:.02em;margin-bottom:14px;
+  background:linear-gradient(180deg,#fff 0%,var(--or2) 40%,var(--or) 62%,var(--red) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 0 #3d1405) drop-shadow(0 10px 22px rgba(255,120,20,.25))}
+.lead{color:var(--mut);max-width:700px;margin-bottom:34px}
+.demo{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#ffd7a8;background:rgba(224,67,27,.18);border:1px solid rgba(224,67,27,.5);padding:3px 10px;border-radius:99px}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;cursor:pointer;border:0;font-family:var(--display);
+  letter-spacing:.08em;font-size:1.3rem;padding:14px 28px;border-radius:12px;color:#1c0a00;
+  background:linear-gradient(180deg,#ffd36b,var(--or) 55%,#e06a0a);box-shadow:0 5px 0 #7a2e03,0 12px 26px rgba(255,140,20,.35);transition:transform .16s,box-shadow .16s,filter .16s}
+.btn:hover{transform:translateY(-3px) scale(1.06);filter:brightness(1.08);box-shadow:0 8px 0 #7a2e03,0 18px 40px rgba(255,140,20,.55)}
+.btn:active{transform:translateY(4px) scale(.98);box-shadow:0 1px 0 #7a2e03}
+.btn.ghost{background:rgba(10,7,8,.6);color:var(--white);border:2px solid rgba(255,255,255,.75);box-shadow:0 0 20px rgba(79,195,255,.2)}
+.btn.ghost:hover{border-color:var(--blue);box-shadow:0 0 30px rgba(79,195,255,.55)}
+.btn.blue{background:linear-gradient(180deg,#a8e6ff,var(--blue) 55%,#1a7fc0);box-shadow:0 5px 0 #0b3d63,0 12px 26px rgba(79,195,255,.35);color:#021827}
+.btn.blue:hover{box-shadow:0 8px 0 #0b3d63,0 18px 40px rgba(79,195,255,.55)}
+.btn.sm{font-size:1.05rem;padding:10px 16px;border-radius:10px}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 5px 0 #7a2e03,0 10px 46px rgba(255,140,20,.85)}}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:50;background:rgba(10,7,8,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topo::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--red),var(--or),var(--blue),transparent);background-size:200% 100%;animation:flow 4s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+.topo .in{max-width:1220px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px 14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:50px;width:auto;filter:drop-shadow(0 0 10px rgba(255,140,20,.5));transition:transform .2s}
+.brand:hover img{transform:rotate(-6deg) scale(1.1)}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.7rem;letter-spacing:.06em;line-height:1}
+.brand b i{font-style:normal;color:var(--or)}
+.topo nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.topo nav::-webkit-scrollbar{display:none}
+.topo nav a{font-family:var(--display);font-size:1.15rem;letter-spacing:.08em;text-decoration:none;padding:8px 12px;border-radius:10px;white-space:nowrap;transition:.16s}
+.topo nav a:hover{background:rgba(255,159,28,.15);color:var(--or2);transform:scale(1.08)}
+.fav-top{position:relative;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--white);border-radius:12px;padding:8px 12px;cursor:pointer;font-size:1rem;transition:.16s}
+.fav-top:hover{transform:scale(1.08);border-color:var(--red)}
+.fav-top span{position:absolute;top:-7px;right:-7px;background:var(--red);color:#fff;font-size:.7rem;font-weight:800;border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px}
+
+/* ---------- ticker ---------- */
+.ticker{position:relative;z-index:1;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#1a0805,#120808 40%,#071422);white-space:nowrap}
+.ticker .lb{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;padding:0 14px;background:var(--red);font-family:var(--display);letter-spacing:.12em;font-size:1.05rem}
+.ticker .tr{display:inline-block;padding:9px 0 9px 100%;animation:tick 46s linear infinite;font-size:.9rem}
+.ticker .tr span{margin-right:48px;color:#f3dcc4}
+.ticker .tr span::before{content:"◆";color:var(--or);margin-right:10px}
+.ticker:hover .tr{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+/* ---------- hero ---------- */
+.hero{min-height:calc(100svh - 110px);display:flex;align-items:center;padding-top:50px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;width:100%}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(3.2rem,9vw,6.4rem);line-height:.9;letter-spacing:.01em;margin:6px 0 18px}
+.hero h1 .o{color:var(--or);text-shadow:0 0 30px rgba(255,140,20,.55)}
+.hero h1 .b{color:var(--blue);text-shadow:0 0 30px rgba(79,195,255,.55)}
+.hero p{color:var(--mut);max-width:560px;margin-bottom:26px;font-size:1.06rem}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badges span{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#f3dcc4}
+.av{position:relative;width:min(84vw,430px);aspect-ratio:1;margin:0 auto}
+.av img{position:absolute;inset:7%;width:86%;height:86%;border-radius:50%;object-fit:cover;border:3px solid var(--or);box-shadow:0 0 0 8px rgba(255,159,28,.12),0 0 70px rgba(255,120,20,.45)}
+.av .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 20%,var(--or) 28%,transparent 36% 52%,var(--blue) 62%,transparent 70%);
+  -webkit-mask:radial-gradient(circle,transparent 63%,#000 64%,#000 67%,transparent 68%);mask:radial-gradient(circle,transparent 63%,#000 64%,#000 67%,transparent 68%);animation:spin 6s linear infinite;filter:blur(.4px) drop-shadow(0 0 8px var(--or))}
+.av .ring.r2{inset:-4%;animation-duration:9s;animation-direction:reverse;opacity:.6}
+@keyframes spin{to{transform:rotate(360deg)}}
+.av .tag{position:absolute;right:2%;bottom:8%;background:var(--red);color:#fff;font-family:var(--display);letter-spacing:.1em;font-size:1.15rem;padding:6px 14px;border-radius:10px;transform:rotate(-6deg);box-shadow:0 8px 24px rgba(224,67,27,.5)}
+
+/* ---------- notícias ---------- */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nw{position:relative;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s;cursor:pointer}
+.nw:hover{transform:translateY(-6px);border-color:var(--or);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 30px rgba(255,140,20,.22)}
+.nw .cv{height:170px;position:relative;overflow:hidden;display:grid;place-items:center}
+.nw .cv b{font-family:var(--display);font-weight:400;font-size:3.4rem;letter-spacing:.04em;color:rgba(255,255,255,.92);text-shadow:0 4px 30px rgba(0,0,0,.6);transition:transform .4s;position:relative;z-index:1;text-align:center;line-height:.9}
+.nw:hover .cv b{transform:scale(1.1) rotate(-2deg)}
+.nw .cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .5s}
+.nw:hover .cv img{transform:scale(1.08)}
+.nw .cv.ok b{display:none}
+.nw .cv.ok::after{background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55));z-index:2}
+.nw .cv::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
+.cv.g1{background:radial-gradient(circle at 30% 30%,#ff5fa2,transparent 55%),radial-gradient(circle at 80% 70%,#28d3ff,transparent 50%),linear-gradient(135deg,#3b0f4f,#0d2b55)}
+.cv.g2{background:radial-gradient(circle at 70% 30%,#5aa9ff,transparent 55%),linear-gradient(135deg,#0b1d4a,#05060d)}
+.cv.g3{background:radial-gradient(circle at 30% 70%,#ff6a1c,transparent 55%),linear-gradient(135deg,#2a0606,#0a0708)}
+.cv.g4{background:radial-gradient(circle at 60% 40%,#ffc24a,transparent 55%),linear-gradient(135deg,#3a1a02,#0a0708)}
+.cv.g5{background:radial-gradient(circle at 40% 40%,#8b5cff,transparent 55%),linear-gradient(135deg,#190b38,#050308)}
+.cv.g6{background:radial-gradient(circle at 60% 60%,#4fc3ff,transparent 55%),linear-gradient(135deg,#06233a,#050308)}
+.nw .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.nw .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.75rem;color:var(--mut)}
+.nw .cat{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+.nw h3{font-size:1.08rem;line-height:1.35;font-weight:800}
+.nw p{color:var(--mut);font-size:.92rem}
+.nw.big{grid-column:span 2;grid-row:span 2}
+.nw.big .cv{height:auto;flex:1;min-height:260px}
+.nw.big .cv b{font-size:5.5rem}
+.nw.big h3{font-size:1.5rem}
+
+/* ---------- loja ---------- */
+.shopbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:0 14px}
+.search input{flex:1;background:transparent;border:0;outline:0;color:var(--txt);font-size:1rem;padding:13px 0}
+.search:focus-within{border-color:var(--or);box-shadow:0 0 0 3px rgba(255,159,28,.18)}
+select.sort{background:#1a1110;color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.95rem;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:.88rem;font-weight:600;transition:.16s}
+.chip:hover{transform:scale(1.06);border-color:var(--or)}
+.chip.on{background:var(--or);color:#1c0a00;border-color:var(--or);box-shadow:0 0 18px rgba(255,159,28,.45)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.pd{position:relative;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.pd:hover{transform:translateY(-7px) scale(1.02);border-color:var(--or);box-shadow:0 20px 44px rgba(0,0,0,.6),0 0 30px rgba(255,140,20,.25)}
+.pd .im{position:relative;aspect-ratio:1;background:#fff;overflow:hidden;cursor:pointer}
+.pd .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pd:hover .im img{transform:scale(1.08)}
+.pd .off{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font-weight:800;font-size:.78rem;padding:4px 9px;border-radius:8px}
+.pd .tg{position:absolute;left:10px;bottom:10px;background:rgba(10,7,8,.85);color:var(--or2);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:4px 9px;border-radius:8px}
+.heart{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(10,7,8,.75);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;transition:transform .16s}
+.heart:hover{transform:scale(1.18)}
+.heart.on{background:var(--red)}
+.pd .bd{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pd h3{font-size:.96rem;line-height:1.3;font-weight:600;min-height:2.6em}
+.pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pr b{font-family:var(--display);font-weight:400;font-size:1.9rem;letter-spacing:.02em;color:var(--or2);line-height:1}
+.pr s{color:var(--mut);font-size:.85rem}
+.pd .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.pd .acts .btn{flex:1;font-size:1rem;padding:10px 8px}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px}
+.note{font-size:.8rem;color:var(--mut);margin-top:18px}
+
+/* ---------- modal ---------- */
+#modal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(4,2,2,.78);backdrop-filter:blur(6px)}
+#modal.on{display:flex}
+.mbox{width:min(920px,100%);max-height:calc(100svh - 32px);overflow:auto;background:linear-gradient(160deg,#1d1210,#0c0808);border:1px solid var(--or);border-radius:22px;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 30px 90px rgba(0,0,0,.8),0 0 50px rgba(255,140,20,.25);animation:pop .35s cubic-bezier(.2,1.3,.4,1)}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.mbox .mi{background:#fff;position:relative;min-height:280px}
+.mbox .mi img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.mbox .mc{padding:26px 24px;display:flex;flex-direction:column;gap:12px;position:relative}
+.mclose{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;font-size:1.2rem;cursor:pointer;transition:.16s}
+.mclose:hover{transform:rotate(90deg) scale(1.1);border-color:var(--or)}
+.mc h3{font-size:1.35rem;line-height:1.25;padding-right:40px}
+.mc .pr b{font-size:2.6rem}
+.opt small{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:6px;font-weight:600}
+.sizes,.qty{display:flex;gap:8px;flex-wrap:wrap}
+.sizes button{min-width:48px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);font-weight:800;cursor:pointer;transition:.15s}
+.sizes button:hover{border-color:var(--or);transform:scale(1.08)}
+.sizes button.on{background:var(--or);color:#1c0a00;border-color:var(--or)}
+.qty{align-items:center}
+.qty button{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:1.3rem;cursor:pointer}
+.qty span{min-width:36px;text-align:center;font-weight:800;font-size:1.2rem}
+.tot{font-size:.95rem;color:var(--mut)}
+.tot b{color:var(--or2)}
+.mc .hint{font-size:.8rem;color:var(--mut)}
+
+/* ---------- vídeos ---------- */
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vd{border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:.22s;display:block}
+.vd:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 0 34px rgba(79,195,255,.28)}
+.vd .th{position:relative;aspect-ratio:16/9;overflow:hidden}
+.vd .th img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .5s}
+.vd:hover .th img{transform:scale(1.08)}
+.vd .th::after{content:"▶";position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(224,67,27,.9);color:#fff;font-size:1.5rem;box-shadow:0 0 30px rgba(224,67,27,.7);transition:transform .2s}
+.vd:hover .th::after{transform:scale(1.15)}
+.vd .th em{position:absolute;right:10px;bottom:10px;z-index:1;background:rgba(0,0,0,.8);font-style:normal;font-size:.75rem;padding:2px 7px;border-radius:6px}
+.vd .bd{padding:14px 16px 18px}
+.vd h3{font-size:1rem;line-height:1.35;font-weight:800;margin-bottom:4px}
+.vd p{font-size:.85rem;color:var(--mut)}
+
+/* ---------- sobre ---------- */
+.about{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:44px;align-items:center}
+.about .ph{border-radius:24px;overflow:hidden;border:2px solid var(--or);box-shadow:0 0 0 8px rgba(255,159,28,.1),0 0 60px rgba(255,120,20,.3);transform:rotate(-2deg);transition:transform .4s}
+.about .ph:hover{transform:rotate(0) scale(1.02)}
+.about h3{font-family:var(--display);font-weight:400;font-size:2.4rem;letter-spacing:.04em;line-height:1}
+.about .role{color:var(--blue);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:800;margin:6px 0 14px}
+.about p{color:var(--mut);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.stats div{text-align:center;padding:14px 6px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-weight:400;font-size:2rem;color:var(--or2);line-height:1.1}
+.stats span{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+
+/* ---------- comunidade ---------- */
+.cta{text-align:center;padding:44px 22px;border-radius:26px;border:2px solid var(--or);background:radial-gradient(ellipse at 50% 0,rgba(255,140,20,.22),rgba(20,12,12,.9) 70%);box-shadow:0 0 60px rgba(255,120,20,.2)}
+.cta p{color:var(--mut);max-width:600px;margin:0 auto 24px}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+footer{position:relative;z-index:1;padding:40px 20px 110px;text-align:center;border-top:1px solid var(--line);background:rgba(6,4,4,.92);color:var(--mut);font-size:.84rem}
+footer img{height:80px;margin:0 auto 12px}
+footer p{max-width:760px;margin:0 auto 8px}
+
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;z-index:95;background:var(--or);color:#1c0a00;padding:12px 20px;border-radius:12px;font-weight:600;transition:.3s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#topo-btn{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;width:52px;height:52px;border-radius:50%;border:2px solid var(--or);background:rgba(10,7,8,.85);color:var(--or2);font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s}
+#topo-btn.on{opacity:1;pointer-events:auto}
+#topo-btn:hover{transform:scale(1.12)}
+
+.rv{opacity:0;translate:0 40px;scale:.97;transition:opacity .8s,translate .8s cubic-bezier(.2,.8,.2,1),scale .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;translate:0 0;scale:1}
+
+/* ---------- INTRO ---------- */
+#intro{display:none;position:fixed;inset:0;z-index:100;background:#050304;overflow:hidden;transition:opacity .9s,visibility .9s}
+html.intro-on #intro{display:block}
+#intro.out{opacity:0;visibility:hidden}
+#ifx{position:absolute;inset:0;width:100%;height:100%}
+#stage{position:absolute;inset:0;perspective:1200px}
+.ch{position:absolute;left:50%;top:46%;width:var(--w);aspect-ratio:2/3;margin-left:calc(var(--w)/-2);margin-top:calc(var(--w)*-.75);opacity:0;will-change:transform,opacity,filter}
+.ch .fr{position:absolute;inset:0;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%);background:#111;overflow:hidden}
+.ch .fr img{width:100%;height:100%;object-fit:cover}
+.ch .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.75)),linear-gradient(115deg,rgba(255,255,255,.18),transparent 30%)}
+.ch .gl{position:absolute;inset:-3px;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%);background:var(--c);filter:blur(0);z-index:-1}
+.ch{filter:drop-shadow(0 0 18px var(--c)) drop-shadow(0 0 40px var(--c))}
+.ch .nm{position:absolute;left:0;right:0;bottom:-8%;text-align:center;font-family:var(--display);font-size:calc(var(--w)*.2);letter-spacing:.06em;color:#fff;text-shadow:0 0 18px var(--c),0 4px 0 rgba(0,0,0,.6);opacity:0}
+#slash{position:absolute;left:-20%;top:50%;width:140%;height:4px;background:linear-gradient(90deg,transparent,#fff 30%,#fff 70%,transparent);box-shadow:0 0 22px #fff,0 0 60px var(--blue);opacity:0;transform-origin:center}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#ring{position:absolute;left:50%;top:46%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:4px solid var(--or2);box-shadow:0 0 30px var(--or),inset 0 0 30px var(--or);opacity:0}
+#ilogo{position:absolute;left:50%;top:44%;width:min(62vw,360px);transform:translate(-50%,-50%) scale(.2);opacity:0;filter:drop-shadow(0 0 30px rgba(255,140,20,.75))}
+#iwel{position:absolute;left:0;right:0;top:calc(44% + min(37vw,220px));text-align:center;padding:0 16px;opacity:0;transform:translateY(20px)}
+#iwel .t1{font-family:var(--display);letter-spacing:.32em;font-size:clamp(1rem,3.6vw,1.4rem);color:var(--blue);text-shadow:0 0 14px rgba(79,195,255,.7)}
+#iwel .t2{font-family:var(--display);font-size:clamp(2rem,7vw,3.4rem);line-height:1;margin:2px 0 18px;letter-spacing:.03em}
+#iwel .t2 i{font-style:normal;color:var(--or)}
+#pular{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px;z-index:5;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.5);color:#fff;font-family:var(--display);letter-spacing:.14em;font-size:1.05rem;padding:8px 16px;border-radius:99px;cursor:pointer;transition:.16s}
+#pular:hover{background:var(--or);color:#1c0a00;border-color:var(--or);transform:scale(1.08)}
+.ibars{position:absolute;left:0;right:0;height:9vh;background:#000;z-index:4;pointer-events:none}
+.ibars.t{top:0}.ibars.b{bottom:0}
+
+@media(max-width:900px){
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .hero{text-align:center}
+  .hero .btns,.badges{justify-content:center}
+  .hero p{margin-left:auto;margin-right:auto}
+  .news{grid-template-columns:1fr 1fr}
+  .nw.big{grid-column:span 2;grid-row:auto}
+  .vids{grid-template-columns:1fr}
+  .mbox{display:block}
+  .mbox .mi{min-height:0;height:min(80vw,46svh)}
+  .about .ph{max-width:340px;margin:0 auto}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  section{padding:64px 16px}
+  .news{grid-template-columns:1fr}
+  .nw.big{grid-column:auto}
+  .nw.big .cv{min-height:200px}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .pd h3{font-size:.86rem}
+  .pr b{font-size:1.5rem}
+  .pd .acts{flex-direction:column}
+  .brand b{display:none}
+  .topo nav a{font-size:1.05rem;padding:8px 9px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= INTRO ================= -->
+<div id="intro">
+  <canvas id="ifx"></canvas>
+  <div id="stage">
+    <div class="ch" id="c1" style="--c:#ff9f1c"><div class="gl"></div><div class="fr"><img src="img/personagem-2.jpg" alt=""></div><div class="nm">ORIHIME</div></div>
+    <div class="ch" id="c2" style="--c:#4fc3ff"><div class="gl"></div><div class="fr"><img src="img/personagem-3.jpg" alt=""></div><div class="nm">URYU</div></div>
+    <div class="ch" id="c3" style="--c:#e0431b"><div class="gl"></div><div class="fr"><img src="img/personagem-1.jpg" alt=""></div><div class="nm">ICHIGO</div></div>
+  </div>
+  <div id="slash"></div>
+  <div id="ring"></div>
+  <img id="ilogo" src="img/logo.png" alt="Nerd Gainz">
+  <div id="iwel">
+    <div class="t1">Seja bem-vindo à página</div>
+    <div class="t2">NERD <i>GAINZ</i></div>
+    <button id="entrar" class="btn pulse" type="button">Entrar no site ▶</button>
+  </div>
+  <div id="flash"></div>
+  <div class="ibars t"></div><div class="ibars b"></div>
+  <button id="pular" type="button">PULAR ▶</button>
+</div>
+
+<canvas id="fx"></canvas>
+
+<div id="site">
+
+<header class="topo">
+  <div class="in">
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt="Nerd Gainz"><b>NERD <i>GAINZ</i></b></a>
+    <nav>
+      <a href="#noticias">Notícias</a>
+      <a href="#loja">Loja</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#comunidade">Contato</a>
+    </nav>
+    <button class="fav-top" id="favTop" type="button" aria-label="Ver favoritos">♥<span id="favN">0</span></button>
+  </div>
+</header>
+
+<div class="ticker"><div class="lb">AO VIVO</div><div class="tr" id="tick"></div></div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker">Anime · Games · Cultura geek</div>
+      <h1>Bleach e games <span class="o">sem filtro.</span> <span class="b">Só reiatsu.</span></h1>
+      <p>Críticas, teorias e reviews do mundo de Bleach, animes e games, com opinião de verdade. E uma loja com camisetas, figures e Funko Pop que valem cada centavo.</p>
+      <div class="btns">
+        <a class="btn pulse" href="#loja">🛒 Ver a loja</a>
+        <a class="btn ghost" href="#videos">▶ Assistir vídeos</a>
+      </div>
+      <div class="badges"><span>Críticas toda semana</span><span>Teorias</span><span>Achados da Shopee</span></div>
+    </div>
+    <div class="av rv"><div class="ring"></div><div class="ring r2"></div><img src="img/avatar.jpg" alt="Criador do canal Nerd Gainz"><div class="tag">Capitão do canal</div></div>
+  </div>
+</section>
+
+<!-- NOTÍCIAS -->
+<section id="noticias">
+  <div class="wrap">
+    <div class="kicker rv">Últimas do mundo geek</div>
+    <h2 class="rv">Notícias</h2>
+    <p class="lead rv">Anime, games e cultura pop em um só lugar. <span class="demo">Notícias fictícias de exemplo</span></p>
+    <div class="news" id="news"></div>
+  </div>
+</section>
+
+<!-- LOJA -->
+<section id="loja">
+  <div class="wrap">
+    <div class="kicker rv">Achados selecionados</div>
+    <h2 class="rv">Loja Nerd Gainz</h2>
+    <p class="lead rv">Camisetas, action figures e Funko Pop de Bleach. Escolha o tamanho, veja os detalhes e compre direto na Shopee com segurança.</p>
+    <div class="shopbar rv">
+      <label class="search"><span>🔎</span><input id="q" type="search" placeholder="Buscar: Ichigo, Funko, camiseta..." autocomplete="off"></label>
+      <select class="sort" id="sort" aria-label="Ordenar">
+        <option value="rel">Mais relevantes</option>
+        <option value="menor">Menor preço</option>
+        <option value="maior">Maior preço</option>
+        <option value="desc">Maior desconto</option>
+      </select>
+    </div>
+    <div class="chips rv" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <p class="note rv">Preços de referência, podem mudar na Shopee. Os links são de afiliado: você paga o mesmo preço e ajuda o canal a crescer.</p>
+  </div>
+</section>
+
+<!-- VÍDEOS -->
+<section id="videos">
+  <div class="wrap">
+    <div class="kicker rv">No canal</div>
+    <h2 class="rv">Vídeos em destaque</h2>
+    <p class="lead rv">Críticas e teorias que dão o que falar nos comentários.</p>
+    <div class="vids">
+      <a class="vd rv" data-link="youtube" href="#"><div class="th"><img src="img/personagem-1.jpg" alt=""><em>18:42</em></div><div class="bd"><h3>A forma Vasto Lorde é a cena mais insana de Bleach?</h3><p>Crítica · Análise de luta</p></div></a>
+      <a class="vd rv" data-link="youtube" href="#"><div class="th"><img src="img/personagem-3.jpg" alt=""><em>14:05</em></div><div class="bd"><h3>Uryu Ishida: o personagem mais subestimado do anime</h3><p>Teoria · Quincy</p></div></a>
+      <a class="vd rv" data-link="youtube" href="#"><div class="th"><img src="img/personagem-2.jpg" alt=""><em>11:27</em></div><div class="bd"><h3>Orihime merecia mais destaque? Opinião sem filtro</h3><p>Crítica · Personagens</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap about">
+    <div class="ph rv"><img src="img/avatar.jpg" alt="Israel Luiz, criador do Nerd Gainz"></div>
+    <div class="rv">
+      <div class="kicker">Quem está por trás</div>
+      <h3>Israel Luiz</h3>
+      <div class="role">Criador do Nerd Gainz</div>
+      <p>Insira sua biografia aqui. Conte como começou o canal, por que Bleach marcou a sua vida e o que o público encontra nos seus vídeos.</p>
+      <p>Aqui é crítica honesta, teoria bem pensada e zero enrolação. E na loja só entra produto que eu compraria.</p>
+      <div class="stats">
+        <div><b>+300</b><span>vídeos monetizados</span></div>
+        <div><b>+20</b><span>posts toda semana</span></div>
+        <div><b>+1 mi</b><span>views no YouTube</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMUNIDADE -->
+<section id="comunidade">
+  <div class="wrap">
+    <div class="cta rv">
+      <div class="kicker">Comunidade</div>
+      <h2>Entra pro esquadrão</h2>
+      <p>Siga o canal, ative o sininho e entre no grupo para receber promoções relâmpago de produtos geek antes de todo mundo.</p>
+      <div class="socials">
+        <a class="btn" data-link="youtube" href="#">▶ YouTube</a>
+        <a class="btn blue" data-link="tiktok" href="#">♪ TikTok</a>
+        <a class="btn ghost" data-link="instagram" href="#">◎ Instagram</a>
+        <a class="btn" data-link="whatsapp" href="#" style="background:linear-gradient(180deg,#6dff8e,#25d366 55%,#128c3e);box-shadow:0 5px 0 #0a5a27,0 12px 26px rgba(37,211,102,.35);color:#032b10">💬 Grupo de promoções</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo.png" alt="Nerd Gainz">
+  <p><b style="color:var(--or2)">Nerd Gainz</b> · Bleach, animes, games e cultura geek.</p>
+  <p>Este site contém links de afiliado. Ao comprar por eles, você paga o mesmo preço e o canal recebe uma pequena comissão.</p>
+  <p>As notícias desta página são fictícias, usadas como exemplo. Imagens de produtos: divulgação das lojas. Personagens e marcas pertencem aos seus respectivos donos.</p>
+  <p style="margin-top:12px">Site criado por <b style="color:var(--or2)">CS Sites</b> em parceria com <b style="color:var(--or2)">Nerd Gainz</b>.</p>
+  <p>© <span id="ano">2026</span> Nerd Gainz. Todos os direitos reservados.</p>
+</footer>
+
+</div><!-- /site -->
+
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="mbox">
+    <div class="mi"><img id="mImg" src="" alt=""></div>
+    <div class="mc">
+      <button class="mclose" id="mClose" type="button" aria-label="Fechar">✕</button>
+      <span class="demo" id="mCat" style="align-self:flex-start"></span>
+      <h3 id="mName"></h3>
+      <div class="pr"><b id="mPrice"></b><s id="mOld"></s></div>
+      <div class="opt" id="mSizeBox"><small>Escolha o tamanho</small><div class="sizes" id="mSizes"></div></div>
+      <div class="opt"><small>Quantidade</small><div class="qty"><button type="button" id="mMinus">−</button><span id="mQ">1</span><button type="button" id="mPlus">+</button></div></div>
+      <div class="tot">Total estimado: <b id="mTot"></b></div>
+      <a class="btn pulse" id="mBuy" href="#" target="_blank" rel="noopener">🛒 Comprar na Shopee</a>
+      <button class="btn ghost sm" id="mFav" type="button">♡ Salvar nos favoritos</button>
+      <div class="hint" id="mHint">Ao abrir a Shopee, selecione o mesmo tamanho e a quantidade.</div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<button id="topo-btn" type="button" aria-label="Voltar ao topo">▲</button>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÕES (edite aqui)
+   ===================================================================== */
+var LINKS = {          /* cole os links entre aspas */
+  youtube:   "",
+  tiktok:    "",
+  instagram: "",
+  whatsapp:  ""        /* link do grupo ou https://wa.me/55DDDNUMERO */
+};
+
+/* PRODUTOS: troque "link" pelo seu link de afiliado da Shopee.
+   Enquanto estiver vazio, o botão abre a busca da Shopee com o nome do produto. */
+var PRODUTOS = [
+ {id:'c2', cat:'Camisetas', nome:'Camiseta Ichigo Kurosaki Oversized · Marrom', preco:44.31, de:83.60, img:'img/camisa-2.jpg', tag:'Mais vendida', link:''},
+ {id:'c1', cat:'Camisetas', nome:'Camiseta Kenpachi Zaraki Oversized · Preta', preco:28.36, de:54.52, img:'img/camisa-1.jpg', tag:'', link:''},
+ {id:'c4', cat:'Camisetas', nome:'Camiseta Bleach Guerreiro Lua Vermelha', preco:41.32, de:66.65, img:'img/camisa-4.jpg', tag:'Novo', link:''},
+ {id:'c5', cat:'Camisetas', nome:'Camiseta Bankai Premium Algodão · Cinza', preco:29.98, de:39.97, img:'img/camisa-5.jpg', tag:'', link:''},
+ {id:'c6', cat:'Camisetas', nome:'Camiseta Ichigo Máscara Hollow · Preta', preco:29.98, de:39.97, img:'img/camisa-6.jpg', tag:'', link:''},
+ {id:'c7', cat:'Camisetas', nome:'Camiseta Ichigo Hollow Estampada · Branca', preco:24.90, de:69.90, img:'img/camisa-7.jpg', tag:'Oferta', link:''},
+ {id:'c3', cat:'Camisetas', nome:'Camiseta Kenpachi Zaraki · Branca', preco:24.90, de:69.90, img:'img/camisa-3.jpg', tag:'', link:''},
+ {id:'b6', cat:'Funko Pop', nome:'Funko Pop Ichigo Kurosaki · Bleach TYBW', preco:142.41, de:149.90, img:'img/boneco-6.jpg', tag:'Original', link:''},
+ {id:'b12',cat:'Funko Pop', nome:'Funko Pop Toshiro Hitsugaya', preco:170.91, de:179.90, img:'img/boneco-12.jpg', tag:'Original', link:''},
+ {id:'b16',cat:'Funko Pop', nome:'Funko Pop Byakuya Kuchiki Bankai', preco:177.56, de:186.90, img:'img/boneco-16.jpg', tag:'Pronta entrega', link:''},
+ {id:'b9', cat:'Funko Pop', nome:'Funko Pop Yoruichi Shihoin · Premium', preco:259.26, de:272.90, img:'img/boneco-9.jpg', tag:'Exclusivo', link:''},
+ {id:'b15',cat:'Action Figures', nome:'Figure White Ichigo e Mugetsu 31cm', preco:470.25, de:500.27, img:'img/boneco-15.jpg', tag:'Premium', link:''},
+ {id:'b8', cat:'Action Figures', nome:'Figura Ichigo Bankai 24cm', preco:243.20, de:517.45, img:'img/boneco-8.jpg', tag:'-53%', link:''},
+ {id:'b10',cat:'Action Figures', nome:'Figure Kenpachi Zaraki Bankai 24cm', preco:342.00, de:360.00, img:'img/boneco-10.jpg', tag:'', link:''},
+ {id:'b14',cat:'Action Figures', nome:'Action Figure Ichigo Kurosaki 25cm', preco:190.00, de:200.00, img:'img/boneco-14.jpg', tag:'', link:''},
+ {id:'b13',cat:'Action Figures', nome:'Figure Ichigo com Zangetsu', preco:122.55, de:129.00, img:'img/boneco-13.jpg', tag:'', link:''},
+ {id:'b11',cat:'Action Figures', nome:'Figure Capitão Kenpachi Zaraki', preco:151.91, de:159.90, img:'img/boneco-11.jpg', tag:'', link:''},
+ {id:'b7', cat:'Action Figures', nome:'Bonecos Bleach com Base · Vários Modelos', preco:151.91, de:159.90, img:'img/boneco-7.jpg', tag:'', link:''},
+ {id:'b4', cat:'Action Figures', nome:'Kit 3 Figuras Ichigo, Rukia e Kenpachi', preco:117.33, de:234.66, img:'img/boneco-4.jpg', tag:'Kit', link:''},
+ {id:'b5', cat:'Mini e Surpresa', nome:'Miniatura Chibi Kenpachi Colecionável', preco:123.41, de:129.90, img:'img/boneco-5.jpg', tag:'', link:''},
+ {id:'b3', cat:'Mini e Surpresa', nome:'Mystery Box Bleach · Figura Surpresa', preco:49.99, de:99.99, img:'img/boneco-3.jpg', tag:'Surpresa', link:''},
+ {id:'b2', cat:'Mini e Surpresa', nome:'Bonecos Chibi Bleach · Escolha o seu', preco:29.90, de:39.90, img:'img/boneco-2.jpg', tag:'', link:''},
+ {id:'b1', cat:'Mini e Surpresa', nome:'Kit Minifiguras de Montar Bleach', preco:9.88, de:15.20, img:'img/boneco-1.jpg', tag:'Mais barato', link:''}
+];
+
+/* demonstração CS Sites: mostra só os produtos com foto */
+PRODUTOS=PRODUTOS.filter(function(p){return ['c1','c4','c6'].indexOf(p.id)>-1});
+/* NOTÍCIAS FICTÍCIAS (exemplo): troque pelos seus textos */
+var NOTICIAS = [
+ {cat:'Games', capa:'GTA<br>VI', g:'g1', img:'img/noticia-1.jpg', t:'GTA 6: fãs montam mapa colaborativo de Vice City com cada detalhe dos trailers', r:'Comunidade junta pistas de ruas, praias e prédios para prever o tamanho do mapa. Será que acertaram?', d:'há 2 horas'},
+ {cat:'Games', capa:'PS5', g:'g2', img:'img/noticia-2.jpg', t:'PS5 recebe atualização com novos temas animados e modo de economia de energia', r:'Mudanças deixam o console mais silencioso no modo descanso, segundo os primeiros testes da galera.', d:'há 5 horas'},
+ {cat:'Anime', capa:'BANKAI', g:'g3', img:'img/noticia-3.jpg', t:'Bleach: fandom brasileiro elege a luta mais marcante de todo o anime', r:'Votação reuniu milhares de fãs e o resultado dividiu os comentários.', d:'ontem'},
+ {cat:'Colecionáveis', capa:'FUNKO', g:'g4', img:'img/noticia-4.jpg', t:'Funkos de Bleach estão entre os colecionáveis mais buscados do mês', r:'Ichigo e Byakuya lideram a procura. Veja os modelos na nossa loja.', d:'ontem'},
+ {cat:'Games', capa:'VS', g:'g5', img:'img/noticia-5.jpg', t:'Comunidade organiza torneio online de jogo de luta de anime com premiação', r:'Inscrições abertas para jogadores de PS5 e PC, com transmissão ao vivo.', d:'há 2 dias'},
+ {cat:'Teoria', capa:'QUINCY', g:'g6', img:'img/noticia-6.jpg', t:'Teoria do canal: o plano de Yhwach e o verdadeiro poder dos Quincy', r:'Analisamos cada luta do vilão e o resultado vai te surpreender.', d:'há 3 dias'}
+];
+
+/* =====================================================================
+   NÚCLEO
+   ===================================================================== */
+window.__ngOk = true;
+try{document.getElementById('ano').textContent=new Date().getFullYear()}catch(e){}
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},3000)}
+function brl(v){return 'R$ '+v.toFixed(2).replace('.',',')}
+function lojaLink(p){return p.link||('https://shopee.com.br/search?keyword='+encodeURIComponent(p.nome))}
+
+/* links sociais */
+$$('[data-link]').forEach(function(a){
+  var u=LINKS[a.dataset.link];
+  if(u){a.href=u;a.target='_blank';a.rel='noopener'}
+  else a.addEventListener('click',function(e){e.preventDefault();toast('Link em breve!')});
+});
+
+/* ticker */
+$('#tick').innerHTML=NOTICIAS.map(function(n){return '<span>'+n.t+'</span>'}).join('')+'<span>Novos produtos de Bleach na loja</span>';
+
+/* notícias */
+$('#news').innerHTML=NOTICIAS.map(function(n,i){
+  return '<article class="nw rv'+(i===0?' big':'')+'"><div class="cv '+n.g+'"><b>'+n.capa+'</b>'+(n.img?'<img src="'+n.img+'" alt="" loading="lazy" onload="this.parentNode.classList.add(\'ok\')" onerror="this.remove()">':'')+'</div><div class="bd"><div class="meta"><span class="cat">'+n.cat+'</span><span>'+n.d+'</span><span class="demo">Fictícia</span></div><h3>'+n.t+'</h3><p>'+n.r+'</p></div></article>';
+}).join('');
+$$('.nw').forEach(function(el){el.addEventListener('click',function(){toast('Notícia de exemplo. Troque pelo seu conteúdo.')})});
+
+/* favoritos */
+var favs=[];try{favs=JSON.parse(localStorage.getItem('ng_favs')||'[]')}catch(e){favs=[]}
+function salvaFav(){try{localStorage.setItem('ng_favs',JSON.stringify(favs))}catch(e){} $('#favN').textContent=favs.length}
+function isFav(id){return favs.indexOf(id)>-1}
+function togFav(id){var i=favs.indexOf(id);if(i>-1){favs.splice(i,1);toast('Removido dos favoritos')}else{favs.push(id);toast('Salvo nos favoritos ♥')}salvaFav();render()}
+salvaFav();
+
+/* loja */
+var cats=['Todos','Camisetas','Action Figures','Funko Pop','Mini e Surpresa','♥ Favoritos'],catOn='Todos';
+$('#chips').innerHTML=cats.map(function(c){return '<button type="button" class="chip'+(c==='Todos'?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join('');
+$$('.chip').forEach(function(b){b.addEventListener('click',function(){catOn=b.dataset.c;$$('.chip').forEach(function(x){x.classList.toggle('on',x===b)});render()})});
+$('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
+$('#favTop').addEventListener('click',function(){catOn='♥ Favoritos';$$('.chip').forEach(function(x){x.classList.toggle('on',x.dataset.c===catOn)});render();location.hash='loja'});
+function desc(p){return p.de>p.preco?Math.round((1-p.preco/p.de)*100):0}
+function render(){
+  var q=$('#q').value.trim().toLowerCase(),s=$('#sort').value;
+  var L=PRODUTOS.filter(function(p){
+    if(catOn==='♥ Favoritos'&&!isFav(p.id))return false;
+    if(catOn!=='Todos'&&catOn!=='♥ Favoritos'&&p.cat!==catOn)return false;
+    return !q||(p.nome+' '+p.cat).toLowerCase().indexOf(q)>-1;
+  });
+  if(s==='menor')L.sort(function(a,b){return a.preco-b.preco});
+  if(s==='maior')L.sort(function(a,b){return b.preco-a.preco});
+  if(s==='desc')L.sort(function(a,b){return desc(b)-desc(a)});
+  $('#grid').innerHTML=L.length?L.map(function(p){
+    var d=desc(p);
+    return '<div class="pd"><div class="im" data-open="'+p.id+'"><img src="'+p.img+'" alt="'+p.nome+'" loading="lazy">'+(d>=10?'<span class="off">-'+d+'%</span>':'')+(p.tag?'<span class="tg">'+p.tag+'</span>':'')+'</div>'+
+      '<button class="heart'+(isFav(p.id)?' on':'')+'" data-fav="'+p.id+'" type="button" aria-label="Favoritar">'+(isFav(p.id)?'♥':'♡')+'</button>'+
+      '<div class="bd"><h3>'+p.nome+'</h3><div class="pr"><b>'+brl(p.preco)+'</b>'+(p.de>p.preco?'<s>'+brl(p.de)+'</s>':'')+'</div>'+
+      '<div class="acts"><button class="btn sm" type="button" data-open="'+p.id+'">Ver e escolher</button></div></div></div>';
+  }).join(''):'<div class="empty">'+(catOn==='♥ Favoritos'?'Você ainda não salvou nenhum favorito. Toque no ♡ dos produtos.':'Nenhum produto encontrado.')+'</div>';
+  $$('[data-open]',$('#grid')).forEach(function(b){b.addEventListener('click',function(){abrir(b.dataset.open)})});
+  $$('[data-fav]',$('#grid')).forEach(function(b){b.addEventListener('click',function(){togFav(b.dataset.fav)})});
+}
+render();
+
+/* modal de produto: tamanho + quantidade */
+var atual=null,qtd=1,tam='M';
+function abrir(id){
+  atual=PRODUTOS.filter(function(p){return p.id===id})[0];if(!atual)return;
+  qtd=1;tam='M';
+  $('#mImg').src=atual.img;$('#mImg').alt=atual.nome;$('#mName').textContent=atual.nome;$('#mCat').textContent=atual.cat;
+  $('#mPrice').textContent=brl(atual.preco);$('#mOld').textContent=atual.de>atual.preco?brl(atual.de):'';
+  var camisa=atual.cat==='Camisetas';
+  $('#mSizeBox').style.display=camisa?'block':'none';
+  $('#mSizes').innerHTML=['P','M','G','GG','XG'].map(function(t){return '<button type="button" class="'+(t===tam?'on':'')+'" data-t="'+t+'">'+t+'</button>'}).join('');
+  $$('#mSizes button').forEach(function(b){b.addEventListener('click',function(){tam=b.dataset.t;$$('#mSizes button').forEach(function(x){x.classList.toggle('on',x===b)});upd()})});
+  $('#mHint').textContent=camisa?'Ao abrir a Shopee, selecione o mesmo tamanho e a quantidade.':'Confira a altura, o material e o prazo de entrega na página da Shopee.';
+  upd();$('#modal').classList.add('on');
+}
+function upd(){
+  $('#mQ').textContent=qtd;$('#mTot').textContent=brl(atual.preco*qtd)+(atual.cat==='Camisetas'?' · tamanho '+tam:'');
+  $('#mBuy').href=lojaLink(atual);
+  $('#mFav').textContent=isFav(atual.id)?'♥ Nos favoritos':'♡ Salvar nos favoritos';
+}
+$('#mMinus').addEventListener('click',function(){if(qtd>1){qtd--;upd()}});
+$('#mPlus').addEventListener('click',function(){if(qtd<10){qtd++;upd()}});
+$('#mFav').addEventListener('click',function(){togFav(atual.id);upd()});
+function fechar(){$('#modal').classList.remove('on')}
+$('#mClose').addEventListener('click',fechar);
+$('#modal').addEventListener('click',function(e){if(e.target.id==='modal')fechar()});
+addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+
+/* reveal + botão topo */
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+  $$('.rv').forEach(function(el){io.observe(el)});
+}else $$('.rv').forEach(function(el){el.classList.add('in')});
+addEventListener('scroll',function(){$('#topo-btn').classList.toggle('on',scrollY>700)},{passive:true});
+$('#topo-btn').addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});
+
+/* =====================================================================
+   FUNDO: partículas de reiatsu (aceleram com o scroll)
+   ===================================================================== */
+function particulas(cv,opt){
+  var x=cv.getContext('2d'),W,H,dpr=Math.min(devicePixelRatio||1,1.5),P=[],last=scrollY,vel=0,run=true;
+  var mob=Math.min(innerWidth,innerHeight)<700;
+  function rs(){W=cv.clientWidth||innerWidth;H=cv.clientHeight||innerHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    P=[];var n=(mob?60:120)*(opt.mult||1);
+    for(var i=0;i<n;i++)P.push(nova(true));}
+  function nova(ini){var blue=Math.random()<.45;return{x:Math.random()*W,y:ini?Math.random()*H:H+20,r:.6+Math.random()*2.4,s:.25+Math.random()*1.1,
+    w:Math.random()*6.28,c:blue?'79,195,255':(Math.random()<.5?'255,159,28':'224,67,27'),a:.25+Math.random()*.6}}
+  rs();addEventListener('resize',rs);
+  function f(){
+    if(!run)return;
+    var dy=scrollY-last;last=scrollY;vel+=(dy-vel)*.1;var boost=1+Math.min(Math.abs(vel)/6,6)+(opt.boost?opt.boost():0);
+    x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+    for(var i=0;i<P.length;i++){var p=P[i];
+      p.y-=p.s*boost;p.w+=.02;p.x+=Math.sin(p.w)*.4;
+      if(p.y<-20){P[i]=nova(false);continue}
+      var len=p.r*(2+boost*1.6);
+      var g=x.createLinearGradient(p.x,p.y,p.x,p.y+len*3);g.addColorStop(0,'rgba('+p.c+','+p.a+')');g.addColorStop(1,'rgba('+p.c+',0)');
+      x.fillStyle=g;x.beginPath();x.ellipse(p.x,p.y+len,p.r,len*1.4,0,0,6.283);x.fill();
+      x.fillStyle='rgba(255,255,255,'+(p.a*.7)+')';x.beginPath();x.arc(p.x,p.y,p.r*.55,0,6.283);x.fill();
+    }
+    x.globalCompositeOperation='source-over';
+    if(!reduced)requestAnimationFrame(f);
+  }
+  requestAnimationFrame(f);
+  return{stop:function(){run=false}};
+}
+/* brilho de fundo do site */
+(function(){var c=$('#fx');c.style.background='radial-gradient(ellipse at 15% 10%,rgba(224,67,27,.22),transparent 45%),radial-gradient(ellipse at 85% 60%,rgba(79,195,255,.14),transparent 45%),radial-gradient(ellipse at 40% 100%,rgba(255,159,28,.16),transparent 50%),#0a0708';particulas(c,{})})();
+
+/* =====================================================================
+   INTRO: Orihime -> Uryu -> Ichigo -> logo
+   ===================================================================== */
+(function(){
+  var html=document.documentElement,intro=$('#intro'),saiu=false,tm=[],boostI=0;
+  var fxI=particulas($('#ifx'),{mult:1.3,boost:function(){return boostI}});
+  function T(f,ms){tm.push(setTimeout(f,ms))}
+  function entrar(){
+    if(saiu)return;saiu=true;tm.forEach(clearTimeout);
+    intro.classList.add('out');
+    setTimeout(function(){html.classList.remove('intro-on');fxI.stop();scrollTo(0,0)},900);
+  }
+  $('#entrar').addEventListener('click',entrar);
+  $('#pular').addEventListener('click',entrar);
+  addEventListener('keydown',function(e){if(html.classList.contains('intro-on')&&(e.key==='Escape'||e.key==='Enter'))entrar()});
+  if(reduced||!Element.prototype.animate){mostraLogo(true);return}
+
+  var W=innerWidth,H=innerHeight,port=H>W;
+  var w=Math.round(port?Math.min(W*.34,H*.24):Math.min(W*.2,H*.36,300));
+  intro.style.setProperty('--w',w+'px');
+  var gap=port?w*.7:w*1.12;
+  var c1=$('#c1'),c2=$('#c2'),c3=$('#c3'),sl=$('#slash'),fl=$('#flash'),stage=$('#stage');
+  var E='cubic-bezier(.16,1,.3,1)';
+  function corte(rot){sl.style.transform='rotate('+rot+'deg)';sl.animate([{opacity:0,transform:'rotate('+rot+'deg) scaleX(.1)'},{opacity:1,transform:'rotate('+rot+'deg) scaleX(1)',offset:.3},{opacity:0,transform:'rotate('+rot+'deg) scaleX(1.1)'}],{duration:420,easing:'ease-out'});
+    fl.animate([{opacity:.0},{opacity:.35},{opacity:0}],{duration:300})}
+  function nome(c){c.querySelector('.nm').animate([{opacity:0,transform:'translateY(14px) scale(.8)'},{opacity:1,transform:'none'}],{duration:500,fill:'forwards',easing:E})}
+  function treme(f){stage.animate([{transform:'none'},{transform:'translate('+f+'px,'+(-f)+'px)'},{transform:'translate('+(-f)+'px,'+f*.6+'px)'},{transform:'translate('+f*.6+'px,'+f*.4+'px)'},{transform:'none'}],{duration:380})}
+
+  /* 1. Orihime pela esquerda */
+  T(function(){corte(-14);boostI=4;
+    c1.animate([{opacity:0,transform:'translateX('+(-W)+'px) skewX(20deg)',filter:'blur(12px) brightness(2)'},{opacity:1,transform:'translateX('+(-gap)+'px) rotate(-4deg)',filter:'blur(0) brightness(1)'}],{duration:800,easing:E,fill:'forwards'});
+    T(function(){nome(c1);boostI=0},500);
+  },400);
+  /* 2. Uryu pela direita */
+  T(function(){corte(12);boostI=4;
+    c2.animate([{opacity:0,transform:'translateX('+W+'px) skewX(-20deg)',filter:'blur(12px) brightness(2)'},{opacity:1,transform:'translateX('+gap+'px) rotate(4deg)',filter:'blur(0) brightness(1)'}],{duration:800,easing:E,fill:'forwards'});
+    T(function(){nome(c2);boostI=0},500);
+  },1500);
+  /* 3. Ichigo explode no centro */
+  T(function(){boostI=9;
+    fl.animate([{opacity:0},{opacity:.9,background:'#ff3d1a'},{opacity:0}],{duration:500});
+    c3.style.zIndex=3;
+    c3.animate([{opacity:0,transform:'translateY(-30px) scale(2.4)',filter:'blur(16px) brightness(3)'},{opacity:1,transform:'scale(1.12)',filter:'blur(0) brightness(1)'}],{duration:620,easing:'cubic-bezier(.2,1.4,.4,1)',fill:'forwards'});
+    T(function(){treme(16);nome(c3)},300);
+    T(function(){boostI=2},800);
+  },2600);
+  /* 4. todos recuam, logo aparece */
+  T(function(){mostraLogo(false)},4300);
+
+  function mostraLogo(semAnim){
+    var logo=$('#ilogo'),wel=$('#iwel'),rg=$('#ring');
+    if(semAnim){[c1,c2,c3].forEach(function(c){c.style.opacity=0});logo.style.opacity=1;logo.style.transform='translate(-50%,-50%) scale(1)';wel.style.opacity=1;wel.style.transform='none';return}
+    fl.animate([{opacity:0},{opacity:1},{opacity:0}],{duration:700});
+    boostI=10;
+    [[c1,-gap,-4],[c2,gap,4],[c3,0,0]].forEach(function(a,i){
+      a[0].animate([{opacity:1,transform:'translateX('+a[1]+'px) rotate('+a[2]+'deg) scale('+(i===2?1.12:1)+')',filter:'brightness(1)'},{opacity:.28,transform:'translateX('+a[1]*1.5+'px) rotate('+a[2]*2+'deg) scale(.8)',filter:'brightness(.5) blur(3px)'}],{duration:900,easing:E,fill:'forwards'});
+    });
+    rg.animate([{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale('+Math.max(W,H)/18+')'}],{duration:1100,easing:'ease-out'});
+    logo.animate([{opacity:0,transform:'translate(-50%,-50%) scale(.2) rotate(-12deg)'},{opacity:1,transform:'translate(-50%,-50%) scale(1.15) rotate(3deg)',offset:.6},{opacity:1,transform:'translate(-50%,-50%) scale(1) rotate(0)'}],{duration:900,easing:'cubic-bezier(.2,1.3,.4,1)',fill:'forwards'});
+    T(function(){treme(10);boostI=1.5},350);
+    wel.animate([{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'none'}],{duration:700,delay:700,easing:E,fill:'forwards'});
+    T(entrar,11000);
+  }
+  /* segurança */
+  T(entrar,20000);
+})();
+</script>
+<script>
+if(self!==top){
+document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");if(h&&h.charAt(0)!=="#"){e.preventDefault();e.stopPropagation();var t=document.getElementById("demoToast");if(!t){t=document.createElement("div");t.id="demoToast";t.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;background:#19A7E8;color:#04101f;font:600 15px system-ui,sans-serif;padding:12px 18px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:opacity .3s";document.body.appendChild(t)}t.textContent="Demonstração: os links externos ficam desativados aqui";t.style.opacity=1;clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity=0},2200)}},true);
+}
+addEventListener("load",function(){[].forEach.call(document.images,function(i){if(i.complete&&!i.naturalWidth)i.style.visibility="hidden"})});
+</script>
+</body>
+</html>
