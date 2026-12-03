@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Estética — modelo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f2;--ink:#2b2220;--mute:#7a6a64;--rose:#c98b7f;--deep:#8e4f45;--sand:#efe2d8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+nav{display:flex;align-items:center;gap:20px;min-height:72px}
+.logo{font:600 26px "Cormorant Garamond",serif;margin-right:auto;letter-spacing:.04em}
+.logo i{color:var(--rose);font-style:normal}
+nav a.l{text-decoration:none;color:var(--mute);font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--deep);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--deep);border:1px solid var(--rose)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:50px 0 70px}
+.hero h1{font-size:clamp(42px,6vw,72px)}
+.hero h1 em{color:var(--deep)}
+.hero p{color:var(--mute);max-width:46ch;margin:18px 0 26px;font-size:18px}
+.art{position:relative;aspect-ratio:4/5;border-radius:220px 220px 24px 24px;background:linear-gradient(160deg,#f3d9cf,#e7b8a9 60%,#c98b7f);overflow:hidden}
+.art .sun{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;left:19%;top:16%;background:radial-gradient(circle at 40% 35%,#fff7f1,#f6d2c4 60%,transparent 62%);animation:b 7s ease-in-out infinite}
+.art .wave{position:absolute;left:-10%;right:-10%;height:46%;bottom:-6%;border-radius:50% 50% 0 0;background:#8e4f45;opacity:.85}
+.art .wave.b{bottom:-14%;background:#2b2220;opacity:.9;animation:s 9s ease-in-out infinite}
+@keyframes b{50%{transform:translateY(-12px)}}
+@keyframes s{50%{transform:translateX(4%)}}
+.badge{position:absolute;left:18px;bottom:18px;background:#fff;padding:12px 16px;border-radius:16px;font-size:14px;box-shadow:0 10px 30px rgba(43,34,32,.15)}
+.badge b{display:block;font:600 22px "Cormorant Garamond",serif;color:var(--deep)}
+section{padding:70px 0}
+.alt{background:var(--sand)}
+h2{font-size:clamp(34px,4.4vw,50px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.card{background:#fff;border-radius:22px;padding:28px;transition:transform .3s,box-shadow .3s;cursor:default}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -20px rgba(142,79,69,.5)}
+.card h3{font-size:28px;margin:10px 0 8px}
+.card p{color:var(--mute);font-size:15px;margin:0}
+.card .p{margin-top:16px;font-weight:700;color:var(--deep)}
+.ic{width:46px;height:46px;border-radius:50%;background:var(--sand);display:grid;place-items:center;color:var(--deep);font:600 20px "Cormorant Garamond",serif}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+.days{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.days button,.hours button{min-height:46px;padding:0 16px;border-radius:14px;border:1px solid #e2cfc5;background:#fff;font:500 15px Manrope,sans-serif;cursor:pointer;color:var(--ink)}
+.days button[aria-pressed=true],.hours button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sum{background:#fff;border-radius:22px;padding:26px}
+.sum b{font:600 26px "Cormorant Garamond",serif}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+footer{padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:760px){.hero,.book{grid-template-columns:1fr}.cards{grid-template-columns:1fr}nav a.l{display:none}.hours{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="w"><nav><div class="logo">AURORA<i>·</i></div><a class="l" href="#proc">Procedimentos</a><a class="l" href="#agenda">Agenda</a><a class="btn" href="#agenda">Agendar avaliação</a></nav></div>
+<div class="w hero">
+  <div>
+    <h1>A sua melhor versão, <em>com naturalidade.</em></h1>
+    <p>Tratamentos faciais e corporais planejados para o seu tipo de pele, com avaliação individual e acompanhamento em cada sessão.</p>
+    <a class="btn" href="#agenda">Agendar avaliação gratuita</a> <a class="btn o" href="#proc">Ver procedimentos</a>
+  </div>
+  <div class="art"><div class="sun"></div><div class="wave"></div><div class="wave b"></div><div class="badge"><b>Avaliação gratuita</b>na primeira visita</div></div>
+</div>
+<section class="alt" id="proc"><div class="w">
+  <h2>Procedimentos</h2>
+  <div class="cards">
+    <div class="card"><div class="ic">L</div><h3>Limpeza de pele</h3><p>Higienização profunda, extração e hidratação para todos os tipos de pele.</p><div class="p">a partir de R$ 180</div></div>
+    <div class="card"><div class="ic">H</div><h3>Harmonização</h3><p>Planejamento facial sob medida, com resultado natural e retornos inclusos.</p><div class="p">sob avaliação</div></div>
+    <div class="card"><div class="ic">D</div><h3>Drenagem</h3><p>Protocolo corporal para reduzir inchaço e melhorar a circulação.</p><div class="p">a partir de R$ 140</div></div>
+  </div>
+</div></section>
+<section id="agenda"><div class="w book">
+  <div>
+    <h2>Escolha o melhor horário</h2>
+    <div class="days" id="days"></div>
+    <div class="hours" id="hours"></div>
+  </div>
+  <div class="sum"><span style="color:var(--mute)">Seu agendamento</span><br><b id="sel">Escolha um dia e um horário</b><p class="note">Ao confirmar, você fala direto com a recepção pelo WhatsApp.</p><button class="btn" type="button" id="conf" style="margin-top:12px">Confirmar pelo WhatsApp</button></div>
+</div></section>
+<footer>Aurora Estética · modelo de demonstração com nome, preços e dados fictícios</footer>
+<script>
+{
+const ds=$=>document.querySelector($);
+const names=["Seg","Ter","Qua","Qui","Sex","Sáb"],hs=["09:00","10:30","13:00","14:30","16:00","17:30","18:30","19:30"];
+let d=null,h=null;
+ds("#days").innerHTML=names.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join("");
+ds("#hours").innerHTML=hs.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join("");
+const upd=()=>{ds("#sel").textContent=d&&h?`${d}, às ${h}`:"Escolha um dia e um horário"};
+document.querySelectorAll("#days button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#days button").forEach(x=>x.setAttribute("aria-pressed",x===b));d=b.textContent;upd()});
+document.querySelectorAll("#hours button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#hours button").forEach(x=>x.setAttribute("aria-pressed",x===b));h=b.textContent;upd()});
+ds("#conf").onclick=()=>{ds("#sel").textContent=d&&h?`Pronto! ${d}, às ${h} (demonstração)`:"Escolha um dia e um horário primeiro"};
+}
+</script>
+</body>
+</html>

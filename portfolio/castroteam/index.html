@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CastroTeam — Consultoria</title>
+<meta name="description" content="Método #CASTROTEAM: transformação corporal inteligente e alta performance integral. Treino, nutrição e acompanhamento online com Mateus Castro.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="img/emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: dono de academia premium falando direto com quem cansou de recomeçar; firme, sem promessa vazia.
+IDEA: a página se comporta como um palco de campeonato: luz dourada cortando o escuro, a marca no centro.
+PICTURE: fotos reais do Mateus e do time recortadas em diagonais douradas, sobre uma academia desfocada que se move ao rolar.
+COLOUR and TYPE: preto #0a0a0a, ouro da logo (#f4d9a6 → #c8894a → #7d4b22), branco para texto; Jost (geométrica como a logo) + Anton para os golpes de impacto.
+LAYOUT: barra de promoção, topo com CTA duplo, dor → método → história → resultados → plataforma → simulador → planos → FAQ → CTA final; WhatsApp sempre à mão.
+*/
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0a;--bg2:#111010;--ink:#f3efe8;--mute:#b3aba0;--line:rgba(212,163,98,.28);
+  --g1:#f6dcaa;--g2:#d9a467;--g3:#b47236;--g4:#7d4b22;
+  --gold:linear-gradient(115deg,#7d4b22 0%,#c8894a 22%,#f6dcaa 45%,#d9a467 62%,#9c5f2c 85%,#e9c48c 100%);
+  --wa:#25d366;
+  --r:18px;
+}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Jost",system-ui,sans-serif;overflow-x:clip}
+body.locked{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
+p{margin:0}
+.gold-t{background:var(--gold);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{position:relative;padding:clamp(64px,9vw,120px) 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--g2);font-weight:500;font-size:15px;margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:1px;background:var(--g2)}
+.h2{font-size:clamp(32px,4.6vw,52px)}
+.lead{color:var(--mute);font-size:clamp(17px,1.5vw,19px);max-width:62ch;margin-top:18px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 "Jost",system-ui,sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.btn-wa{background:var(--wa);color:#05210f;box-shadow:0 10px 30px -10px rgba(37,211,102,.7)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(37,211,102,.9)}
+.btn-gold{background:var(--gold);background-size:200% 100%;color:#1a0f05;animation:sheen 5s linear infinite;box-shadow:0 10px 30px -12px rgba(217,164,103,.8)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--g2);color:var(--g1)}
+.btn svg{width:20px;height:20px;flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* ---------- background ---------- */
+#bgphoto{position:fixed;inset:-10%;z-index:-3;background:url(img/helper.jpg) center/cover;filter:blur(16px) brightness(.22) saturate(.5);will-change:transform}
+#bgfx{position:fixed;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
+#bgmark{position:fixed;right:-12vw;top:50%;width:min(70vw,780px);z-index:-1;opacity:.05;pointer-events:none;transform:translateY(-50%);will-change:transform}
+.veil{background:linear-gradient(180deg,rgba(10,10,10,.92),rgba(10,10,10,.78) 20%,rgba(10,10,10,.78) 80%,rgba(10,10,10,.92))}
+
+/* ---------- promo bar + header ---------- */
+.promo{position:relative;z-index:60;background:var(--gold);background-size:200% 100%;animation:sheen 8s linear infinite;color:#1a0f05;font-size:15px;font-weight:500}
+.promo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 16px;min-height:44px;padding-block:6px;text-align:center}
+.promo b{font-weight:800}
+.promo a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.promo .cd{font-variant-numeric:tabular-nums;white-space:nowrap;background:rgba(26,15,5,.12);padding:2px 10px;border-radius:99px}
+header{position:sticky;top:0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(10,10,10,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;align-items:center;gap:24px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:40px;height:auto}
+.brand span{font-weight:400;letter-spacing:.32em;font-size:18px}
+.menu{display:flex;gap:20px;font-size:15px;white-space:nowrap}
+.menu a{text-decoration:none;color:var(--mute);transition:color .2s}
+.menu a:hover{color:var(--g1)}
+.nav .acts{display:flex;gap:10px}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;background:transparent;border:1px solid var(--line);color:var(--ink);cursor:pointer}
+@media(max-width:1200px){.menu{display:none}.burger{display:inline-grid;place-items:center}
+  .menu.open{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:rgba(10,10,10,.97);padding:18px max(5vw,18px) 26px;border-bottom:1px solid var(--line);gap:6px}
+  .menu.open a{padding:10px 0;font-size:18px;color:var(--ink)}}
+@media(max-width:600px){.nav .btn-gold{display:none}.brand span{display:none}.nav{gap:10px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow-x:clip;min-height:calc(100svh - 120px);display:grid;align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(60px,7vw,90px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px);font-weight:700;letter-spacing:-.01em}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.1,1)}
+.ready .hero h1 .line>span{transform:none}
+.hero h1 .line:nth-child(2)>span{transition-delay:.12s}.hero h1 .line:nth-child(3)>span{transition-delay:.24s}
+.hero .lead{opacity:0;transform:translateY(20px);transition:1s .5s}
+.hero .btns{opacity:0;transform:translateY(20px);transition:1s .7s}
+.ready .hero .lead,.ready .hero .btns{opacity:1;transform:none}
+.hero-pic{position:relative;aspect-ratio:4/5;opacity:0;transform:scale(.94);transition:1.4s .2s cubic-bezier(.2,.8,.1,1)}
+.ready .hero-pic{opacity:1;transform:none}
+.hero-pic .frame{position:absolute;inset:0;clip-path:polygon(14% 0,100% 0,100% 86%,86% 100%,0 100%,0 14%);overflow:hidden;background:#111}
+.hero-pic .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(1.04)}
+.hero-pic .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,10,10,.95) 92%)}
+.hero-pic .edge{position:absolute;inset:-12px;border:1px solid var(--g3);clip-path:polygon(14% 0,100% 0,100% 86%,86% 100%,0 100%,0 14%);opacity:.6}
+.hero-pic .slash{position:absolute;left:-10%;right:-10%;height:2px;top:38%;background:var(--gold);transform:rotate(-14deg);box-shadow:0 0 18px rgba(246,220,170,.7);animation:slash 5s 2s ease-in-out infinite}
+@keyframes slash{0%,70%{clip-path:inset(0 100% 0 0)}85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}
+.hero-pic .tag{position:absolute;left:8%;bottom:7%;right:8%}
+.hero-pic .tag strong{display:block;font:400 clamp(26px,3vw,36px)/1 "Anton";letter-spacing:.02em}
+.hero-pic .tag span{color:var(--g1);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:clamp(40px,6vw,70px)}
+.stat{background:rgba(12,11,10,.9);padding:22px 20px}
+.stat b{display:block;font:400 clamp(34px,4vw,48px)/1 "Anton"}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}.hero-pic{max-width:460px;width:100%;margin:0 auto;order:-1;aspect-ratio:1/1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.1,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ---------- pain ---------- */
+.week{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
+.day{position:relative;padding:24px 22px 26px;border:1px solid var(--line);border-radius:var(--r);background:rgba(17,16,16,.75);overflow:hidden}
+.day small{color:var(--g2);font-weight:600;font-size:14px}
+.day h3{font-size:22px;margin:8px 0 8px}
+.day p{color:var(--mute);font-size:16px}
+.day .bar{height:4px;border-radius:4px;background:rgba(255,255,255,.08);margin-top:18px;overflow:hidden}
+.day .bar i{display:block;height:100%;background:var(--gold);width:0;transition:width 1.4s cubic-bezier(.2,.8,.1,1)}
+.day.in .bar i{width:var(--w)}
+.day:last-child{border-color:rgba(220,90,70,.45)}
+.day:last-child .bar i{background:linear-gradient(90deg,#c0392b,#e2725b)}
+.turn{margin-top:50px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:clamp(26px,4vw,44px);border-radius:24px;background:linear-gradient(120deg,rgba(125,75,34,.35),rgba(17,16,16,.85) 60%);border:1px solid var(--line)}
+.turn h3{font-size:clamp(26px,3.4vw,40px)}
+.turn p{color:var(--mute);margin-top:10px}
+@media(max-width:880px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}.turn{grid-template-columns:1fr}}
+@media(max-width:520px){.week{grid-template-columns:1fr}}
+
+/* ---------- method ---------- */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:46px}
+.pillar{position:relative;padding:34px 28px 30px;border-radius:22px;background:rgba(17,16,16,.82);border:1px solid var(--line);overflow:hidden;transition:transform .4s,border-color .4s}
+.pillar:hover{transform:translateY(-6px);border-color:var(--g2)}
+.pillar::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1s .3s}
+.pillar.in::before{transform:none}
+.pillar svg{width:52px;height:52px;margin-bottom:20px}
+.pillar h3{font-size:25px;margin-bottom:12px}
+.pillar p{color:var(--mute);font-size:16px}
+.integral{overflow:clip;overflow-clip-margin:0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,60px);align-items:center;margin-top:clamp(60px,8vw,100px)}
+.integral h3{font-size:clamp(28px,3.6vw,42px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{padding:10px 18px;border-radius:99px;border:1px solid var(--line);background:rgba(17,16,16,.8);font-size:15px}
+.orbit{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
+.orbit .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed var(--line);animation:spin 60s linear infinite}
+.orbit .ring:nth-child(2){inset:16%;animation-direction:reverse;animation-duration:44s}
+.orbit .core{position:absolute;inset:32%;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,rgba(217,164,103,.25),transparent 70%)}
+.orbit .core img{width:70%}
+.orbit .dot{position:absolute;left:50%;top:50%;width:0;height:0}
+.orbit .dot span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;padding:8px 14px;border-radius:99px;background:#15120f;border:1px solid var(--g3);font-size:14px;color:var(--g1)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:880px){.pillars{grid-template-columns:1fr}.integral{grid-template-columns:1fr}}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,70px);align-items:start}
+.about-pic{position:sticky;top:110px}
+.about-pic .ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4}
+.about-pic .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.about-pic .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,.9))}
+.about-pic .sig{position:absolute;left:24px;bottom:20px;z-index:1}
+.about-pic .sig b{font:400 34px/1 "Anton";display:block}
+.about-pic .sig span{color:var(--g1);font-size:15px}
+.timeline{margin-top:34px;border-left:1px solid var(--line);padding-left:28px;display:grid;gap:30px}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-34px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--g2);box-shadow:0 0 0 4px rgba(217,164,103,.12)}
+.tl small{color:var(--g2);font-weight:600;font-size:15px}
+.tl h3{font-size:22px;margin:4px 0 6px}
+.tl p{color:var(--mute);font-size:16px}
+.quote{margin-top:40px;padding:28px 30px;border-radius:20px;background:rgba(17,16,16,.85);border:1px solid var(--line);font-size:clamp(19px,2vw,23px);line-height:1.45}
+.quote cite{display:block;margin-top:12px;color:var(--g2);font-style:normal;font-size:15px}
+@media(max-width:880px){.about{grid-template-columns:1fr}.about-pic{position:relative;top:0;max-width:440px}}
+
+/* ---------- team / results ---------- */
+.team{position:relative;border-radius:28px;overflow:hidden;min-height:520px;display:grid;align-items:end;margin-top:44px}
+.team img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.team::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,.55) 50%,rgba(10,10,10,.2)),linear-gradient(0deg,rgba(10,10,10,.9),transparent 50%)}
+.team .txt{position:relative;z-index:1;padding:clamp(26px,4vw,50px);max-width:620px}
+.team h3{font-size:clamp(28px,3.4vw,42px)}
+.team p{color:#d6cfc4;margin-top:12px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.who div{padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:rgba(17,16,16,.8);font-size:16px}
+.who b{display:block;color:var(--g1);font-weight:600}
+.proof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.proof .ph{position:relative;border-radius:24px;overflow:hidden;min-height:420px}
+.proof .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proof .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.92),transparent 55%)}
+.proof .ph .cap{position:absolute;z-index:1;left:24px;right:24px;bottom:22px}
+.proof .ph .cap b{font:400 28px/1.1 "Anton";display:block}
+.proof .ph .cap span{color:var(--mute);font-size:15px}
+.nums{display:grid;gap:12px}
+.num{padding:24px 26px;border-radius:20px;border:1px solid var(--line);background:rgba(17,16,16,.85);display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.num b{font:400 clamp(40px,4.6vw,58px)/1 "Anton"}
+.num span{color:var(--mute)}
+@media(max-width:880px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}.proof{grid-template-columns:1fr}}
+@media(max-width:520px){.who{grid-template-columns:1fr}.team{min-height:460px}}
+
+/* ---------- steps + platform ---------- */
+.plat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(30px,5vw,70px);align-items:center}
+.steps{display:grid;gap:14px;margin-top:34px;counter-reset:s}
+.step{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:rgba(17,16,16,.82)}
+.step i{counter-increment:s;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:400 20px "Anton";background:rgba(217,164,103,.12);color:var(--g1);font-style:normal}
+.step i::before{content:counter(s)}
+.step b{display:block;font-size:18px}
+.step span{color:var(--mute);font-size:15px}
+.phone{position:relative;width:min(340px,100%);margin:0 auto;aspect-ratio:9/18.5;border-radius:44px;padding:12px;background:linear-gradient(145deg,#2a2520,#0d0c0b);box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(217,164,103,.35),0 0 80px -20px rgba(217,164,103,.35);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.screen{height:100%;border-radius:34px;background:#0e0d0c;overflow:hidden;padding:22px 16px;display:flex;flex-direction:column;gap:12px;font-size:13px}
+.scr-top{display:flex;align-items:center;justify-content:space-between}
+.scr-top img{width:28px}
+.scr-top b{font-size:14px}
+.card{border-radius:16px;background:#171513;border:1px solid rgba(217,164,103,.18);padding:12px 14px}
+.card small{color:var(--mute);font-size:13px;display:block}
+.card .big{font:400 26px/1.1 "Anton";color:var(--g1)}
+.spark{height:62px;width:100%;margin-top:6px}
+.prog{height:7px;border-radius:9px;background:rgba(255,255,255,.07);margin-top:8px;overflow:hidden}
+.prog i{display:block;height:100%;width:72%;background:var(--gold)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink);margin-top:4px}
+.check::before{content:"";width:14px;height:14px;border-radius:4px;background:var(--gold);flex:none}
+.soon{display:inline-block;font-size:13px;color:#1a0f05;background:var(--g1);padding:1px 8px;border-radius:99px;margin-left:6px}
+@media(max-width:880px){.plat{grid-template-columns:1fr}}
+
+/* ---------- simulator ---------- */
+.sim{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,50px);align-items:start;margin-top:40px}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:#0d0c0b;border:1px solid var(--line);aspect-ratio:3/4;touch-action:pan-y;cursor:crosshair}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#simAfter{clip-path:inset(0 0 0 50%)}
+.divider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--g1);box-shadow:0 0 14px rgba(246,220,170,.8);pointer-events:none}
+.divider::after{content:"‹ ›";position:absolute;top:50%;left:50%;width:42px;height:42px;border-radius:50%;transform:translate(-50%,-50%);background:var(--gold);color:#1a0f05;display:grid;place-items:center;font:700 18px/1 system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.6)}
+.lbl{position:absolute;top:14px;padding:6px 12px;border-radius:99px;background:rgba(10,10,10,.75);font-size:14px;pointer-events:none}
+.lbl.l{left:14px}.lbl.r{right:14px;color:var(--g1)}
+.marker{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:2px dashed var(--g1);pointer-events:none;opacity:.8}
+.compare{position:absolute;left:0;right:0;bottom:0;width:100%;height:56px;opacity:0;cursor:ew-resize;margin:0}
+.panel{padding:clamp(22px,3vw,32px);border-radius:24px;border:1px solid var(--line);background:rgba(17,16,16,.88)}
+.panel h3{font-size:24px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;border-radius:16px;background:#0d0c0b;border:1px solid var(--line);margin:20px 0}
+.seg button{min-height:46px;border-radius:12px;border:0;background:transparent;color:var(--mute);font:600 16px "Jost",system-ui,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--gold);color:#1a0f05}
+.field{margin-top:18px}
+.field label{display:flex;justify-content:space-between;gap:10px;font-weight:500;margin-bottom:10px}
+.field label output{font:400 26px/1 "Anton";color:var(--g1);white-space:nowrap}
+input[type=range]{width:100%;accent-color:#d9a467;height:28px}
+.up{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:14px;border:1px dashed var(--g2);color:var(--g1);cursor:pointer;font-weight:600;margin-top:6px;transition:background .2s}
+.up:hover{background:rgba(217,164,103,.08)}
+.up input{position:absolute;width:1px;height:1px;opacity:0}
+.note{font-size:14px;color:var(--mute);margin-top:14px;line-height:1.5}
+.hint{font-size:14px;color:var(--g2);margin-top:12px}
+@media(max-width:880px){.sim{grid-template-columns:1fr}}
+
+/* ---------- plans ---------- */
+.plans{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px;margin-top:44px;align-items:stretch}
+.plan{position:relative;padding:clamp(28px,4vw,44px);border-radius:28px;border:1px solid var(--line);background:rgba(17,16,16,.9);overflow:hidden}
+.plan.hot{border:1px solid transparent;background:linear-gradient(#141210,#141210) padding-box,var(--gold) border-box}
+.plan.hot::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;background:url(img/emblem.png) center/contain no-repeat;opacity:.08;transform:rotate(-12deg)}
+.ribbon{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:rgba(220,90,70,.16);border:1px solid rgba(220,90,70,.5);color:#ffb2a3;font-weight:600;font-size:14px}
+.ribbon i{width:8px;height:8px;border-radius:50%;background:#ff6b55;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.plan h3{font-size:clamp(26px,3vw,34px);margin:18px 0 8px}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:22px 0 6px}
+.price s{color:var(--mute);font-size:22px}
+.price b{font:400 clamp(56px,7vw,84px)/1 "Anton";white-space:nowrap}
+.price small{color:var(--mute)}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:radial-gradient(circle,#1a0f05 30%,transparent 32%),var(--gold)}
+.clock{display:flex;gap:8px;margin-top:22px}
+.clock div{min-width:64px;text-align:center;padding:10px 8px;border-radius:12px;background:#0d0c0b;border:1px solid var(--line)}
+.clock b{display:block;font:400 26px/1 "Anton";font-variant-numeric:tabular-nums}
+.clock span{font-size:13px;color:var(--mute)}
+@media(max-width:880px){.plans{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{margin-top:36px;display:grid;gap:10px;max-width:880px}
+.faq details{border:1px solid var(--line);border-radius:16px;background:rgba(17,16,16,.85);padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 30px/1 "Jost",system-ui,sans-serif;color:var(--g2);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mute);padding-bottom:20px}
+
+/* ---------- final + footer ---------- */
+.final{position:relative;text-align:center;overflow:hidden}
+.final .bigmark{position:absolute;left:50%;top:50%;width:min(90vw,760px);transform:translate(-50%,-50%);opacity:.07;pointer-events:none}
+.final h2{font-size:clamp(34px,5.4vw,64px);max-width:18ch;margin:0 auto}
+.final .lead{margin:20px auto 0}
+.final .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:40px 0 110px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+footer img{width:180px}
+footer a{color:var(--ink);text-decoration:none}
+footer a:hover{color:var(--g1)}
+
+/* ---------- floating whatsapp ---------- */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:10px;padding:0 20px 0 16px;min-height:60px;border-radius:99px;background:var(--wa);color:#05210f;text-decoration:none;font-weight:700;box-shadow:0 14px 40px -10px rgba(37,211,102,.8);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.8,.1,1)}
+.fab.on{transform:none}
+.fab svg{width:28px;height:28px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--wa);animation:ping 2.2s infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.35);opacity:0}}
+@media(max-width:520px){.fab span{display:none}.fab{padding:0;width:62px;justify-content:center}}
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+#intro{position:fixed;inset:0;z-index:100;background:#050505;overflow:hidden;color:#fff}
+#intro.out{animation:introOut 1.1s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes introOut{to{clip-path:inset(0 0 100% 0)}}
+#intro .scene{position:absolute;inset:0;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .9s}
+#intro .scene.on{opacity:1;pointer-events:auto}
+.skipall{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;z-index:20;min-height:44px;padding:0 18px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;font:500 15px "Jost",system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.skipall:hover{background:rgba(255,255,255,.16)}
+/* scene 1: name */
+.s1 .lines i{position:absolute;height:1px;width:140vmax;left:50%;top:50%;background:linear-gradient(90deg,transparent,var(--g1),transparent);transform-origin:center}
+.s1.on .lines i{animation:cut 1.6s cubic-bezier(.7,0,.2,1) both}
+.s1 .lines i:nth-child(1){transform:translate(-50%,-50%) rotate(-18deg) translateY(-90px)}
+.s1 .lines i:nth-child(2){transform:translate(-50%,-50%) rotate(-18deg) translateY(110px);animation-delay:.15s!important}
+.s1 .lines i:nth-child(3){transform:translate(-50%,-50%) rotate(72deg);animation-delay:.3s!important;opacity:.5}
+@keyframes cut{from{clip-path:inset(0 100% 0 0)}60%{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 0 100%)}}
+.s1 .name{position:relative;text-align:center;padding:0 16px}
+.s1 h1{font:400 clamp(54px,12vw,170px)/.95 "Anton";letter-spacing:.04em;display:flex;justify-content:center;flex-wrap:wrap;gap:0 .3em}
+.s1 h1 .w{display:inline-flex}
+.s1 h1 .ch{display:inline-block;opacity:0;transform:translateY(60%) scale(1.3);filter:blur(12px)}
+.s1.on h1 .ch{animation:chIn .9s cubic-bezier(.2,.8,.1,1) forwards;animation-delay:calc(var(--i)*70ms + .4s)}
+@keyframes chIn{to{opacity:1;transform:none;filter:none}}
+.s1.on h1 .ch.gold-t{animation:chIn .9s cubic-bezier(.2,.8,.1,1) calc(var(--i)*70ms + .4s) forwards,sheen 3s linear infinite}
+.s1 .sub{margin-top:18px;letter-spacing:.42em;font-size:clamp(12px,1.6vw,16px);color:var(--g1);opacity:0}
+.s1.on .sub{animation:fade 1s 1.5s forwards}
+.s1 .go{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px;opacity:0}
+.s1.on .go{animation:fade 1s 2s forwards}
+@keyframes fade{to{opacity:1}}
+/* scene 2: video */
+.s2{background:#000}
+.vbox{position:relative;width:min(92vw,calc(78svh*16/9));aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0d0c0b;box-shadow:0 0 0 1px rgba(217,164,103,.35),0 30px 90px -20px rgba(217,164,103,.25)}
+.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vfall{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 50% 40%,rgba(125,75,34,.45),#0a0a0a 70%)}
+.vfall img{width:min(180px,30%);margin:0 auto 18px}
+.vfall p{color:var(--mute);max-width:44ch;margin:8px auto 18px;font-size:16px}
+.vbar{position:absolute;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 16px}
+.vtitle{position:absolute;top:max(22px,env(safe-area-inset-top));left:22px;right:160px;font-size:15px;color:var(--g1)}
+/* scene 3: montage */
+.s3{background:#050505}
+.wm{position:absolute;width:min(110vmin,1100px);left:50%;top:50%;opacity:.07;transform:translate(-50%,-50%);animation:spin 40s linear infinite}
+.slide{position:absolute;inset:0;opacity:0}
+.slide .blur{position:absolute;inset:-8%;background-size:cover;background-position:center;filter:blur(30px) brightness(.32) saturate(.7)}
+.slide .pic{position:absolute;top:7%;bottom:7%;width:min(44vw,calc(86svh*.8));overflow:hidden;clip-path:polygon(0 0,0 0,0 100%,0 100%)}
+.slide.r .pic{right:7%}.slide.l .pic{left:7%}
+.slide .pic img{width:100%;height:100%;object-fit:cover}
+.slide .txt{position:absolute;top:50%;width:min(44vw,600px);transform:translateY(-50%)}
+.slide.r .txt{left:7%}.slide.l .txt{right:7%;text-align:right}
+.slide .big{font:400 clamp(48px,8vw,132px)/.92 "Anton";letter-spacing:.01em;overflow:hidden}
+.slide .big span{display:block;transform:translateY(105%)}
+.slide .small{margin-top:16px;font-size:clamp(16px,1.8vw,22px);color:var(--g1);opacity:0}
+.slide .gl{position:absolute;left:-20%;right:-20%;height:3px;top:50%;background:var(--gold);box-shadow:0 0 24px rgba(246,220,170,.8);transform:rotate(-16deg);clip-path:inset(0 100% 0 0)}
+.slide .gl.b{top:62%;height:1px;transform:rotate(-16deg)}
+@media(max-width:760px){
+  .slide .pic{top:0;bottom:auto;left:0!important;right:0!important;width:100%;height:68svh}
+  .slide .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#050505)}
+  .slide .txt{top:auto;bottom:8svh;left:6%!important;right:6%!important;width:auto;transform:none;text-align:left!important}
+}
+.s3 .final-logo{position:absolute;inset:0;display:grid;place-items:center;opacity:0}
+.final-logo .lg{position:relative;width:min(78vw,620px)}
+.final-logo .lg img{width:100%}
+.final-logo .shine{position:absolute;inset:0;-webkit-mask:url(img/logo.png) center/100% 100% no-repeat;mask:url(img/logo.png) center/100% 100% no-repeat;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%);background-size:300% 100%;background-position:150% 0}
+.flash{position:absolute;inset:0;background:radial-gradient(circle,#f6dcaa,#7d4b22 40%,transparent 70%);opacity:0;pointer-events:none;mix-blend-mode:screen}
+.progress{position:absolute;left:0;bottom:0;height:3px;background:var(--gold);width:0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+<script>if(self!==top){try{sessionStorage.setItem("ct_intro","1")}catch(e){}}</script>
+</head>
+<body class="locked">
+
+<!-- ======================== INTRO ======================== -->
+<div id="intro" aria-label="Abertura">
+  <button class="skipall" id="skipAll" type="button">Pular introdução ›</button>
+
+  <section class="scene s1" id="s1">
+    <div class="lines"><i></i><i></i><i></i></div>
+    <div class="name">
+      <h1 aria-label="Castro Team"><span class="w" data-w="CASTRO"></span><span class="w" data-w="TEAM"></span></h1>
+      <div class="sub">HIGH PERFORMANCE COACHING</div>
+      <div class="go">
+        <button class="btn btn-gold" id="playStory" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Assistir à nossa história</button>
+        <button class="btn btn-ghost" id="toSite" type="button">Ir direto ao site</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s2" id="s2">
+    <div class="vtitle">Mateus Castro conta como nasceu a #CASTROTEAM</div>
+    <div class="vbox" id="vbox">
+      <div class="vfall" id="vfall">
+        <div>
+          <img src="img/emblem.png" alt="">
+          <strong>O vídeo toca aqui no site publicado</strong>
+          <p>Nesta prévia o player do YouTube fica bloqueado. No site final (GitHub Pages) ele abre automaticamente.</p>
+          <a class="btn btn-ghost" href="https://youtu.be/ra7dx8Z68JA" target="_blank" rel="noopener">Assistir no YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="vbar">
+      <button class="btn btn-ghost" id="unmute" type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 10v4h4l5 5V5L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Ativar som</button>
+      <button class="btn btn-gold" id="skipVideo" type="button">Pular vídeo ›</button>
+    </div>
+  </section>
+
+  <section class="scene s3" id="s3">
+    <img class="wm" src="img/emblem.png" alt="">
+    <div class="slide r" data-img="img/arms.jpg" data-pos="50% 12%">
+      <div class="blur"></div><div class="pic"><img alt="Mateus Castro de braços cruzados na academia"></div>
+      <i class="gl"></i><i class="gl b"></i>
+      <div class="txt"><div class="big"><span>MATEUS</span><span class="gold-t">CASTRO</span></div><div class="small">Head coach · fundador da #CASTROTEAM</div></div>
+    </div>
+    <div class="slide l" data-img="img/helper.jpg" data-pos="60% 30%">
+      <div class="blur"></div><div class="pic"><img alt="Mateus treinando com auxílio de outro atleta"></div>
+      <i class="gl"></i><i class="gl b"></i>
+      <div class="txt"><div class="big"><span>17+</span><span class="gold-t">TÍTULOS</span></div><div class="small">Campeão mineiro, brasileiro e sul-americano</div></div>
+    </div>
+    <div class="slide r" data-img="img/team.jpg" data-pos="40% 60%">
+      <div class="blur"></div><div class="pic"><img alt="Equipe CastroTeam reunida na escada da academia"></div>
+      <i class="gl"></i><i class="gl b"></i>
+      <div class="txt"><div class="big"><span>NOSSO</span><span class="gold-t">TIME</span></div><div class="small">60+ atletas formados · 100+ títulos da equipe</div></div>
+    </div>
+    <div class="slide l" data-img="img/side.jpg" data-pos="50% 20%">
+      <div class="blur"></div><div class="pic"><img alt="Mateus treinando bíceps no cabo"></div>
+      <i class="gl"></i><i class="gl b"></i>
+      <div class="txt"><div class="big"><span>ALTA</span><span class="gold-t">PERFORMANCE</span></div><div class="small">Corpo, rotina, sono e foco no mesmo plano</div></div>
+    </div>
+    <div class="final-logo"><div class="lg"><img src="img/logo.png" alt="CastroTeam — High Performance Coaching"><div class="shine"></div></div></div>
+    <div class="flash"></div>
+    <div class="progress" id="mprog"></div>
+  </section>
+</div>
+
+<!-- ======================== SITE ======================== -->
+<div id="bgphoto"></div>
+<canvas id="bgfx"></canvas>
+<img id="bgmark" src="img/emblem.png" alt="">
+
+<div class="promo" id="promo">
+  <div class="wrap">
+    <span><b>Últimas 2 vagas para dezembro:</b> Dieta + Treino + Protocolo de <s>R$ 497</s> por <b>R$ 397</b></span>
+    <span class="cd" id="promoCd"></span>
+    <a class="wa-promo" href="#">Agendar meu horário</a>
+  </div>
+</div>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#topo"><img src="img/emblem.png" alt=""><span>CASTROTEAM</span></a>
+    <nav class="menu" id="menu">
+      <a href="#metodo">Método</a><a href="#quem-somos">Quem somos</a><a href="#resultados">Resultados</a><a href="#plataforma">Plataforma</a><a href="#simulador">Simulador</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="acts">
+      <a class="btn btn-ghost plat-link" href="#">Entrar</a>
+      <a class="btn btn-gold" href="#planos">Adquirir plano</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="topo">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Transformação corporal inteligente</div>
+          <h1><span class="line"><span>Talvez o problema</span></span><span class="line"><span>nunca tenha sido a sua</span></span><span class="line"><span class="gold-t">falta de disciplina.</span></span></h1>
+          <p class="lead">Você recebeu uma estratégia genérica para uma rotina que não é genérica. Aqui o plano se adapta a você, e não o contrário: sem viver em função da dieta, sem abandonar a vida social, sem treinar duas horas por dia.</p>
+          <div class="btns">
+            <a class="btn btn-wa wa" data-msg="geral" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Falar no WhatsApp agora</a>
+            <a class="btn btn-ghost" href="#simulador">Simular meu shape</a>
+          </div>
+        </div>
+        <div class="hero-pic">
+          <div class="edge"></div>
+          <div class="frame"><img src="img/arms.jpg" alt="Mateus Castro, head coach da CastroTeam"></div>
+          <i class="slash"></i>
+          <div class="tag"><strong>MATEUS CASTRO</strong><span>Head coach · 17+ títulos no fisiculturismo</span></div>
+        </div>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b class="gold-t" data-count="17" data-suf="+">0</b><span>títulos no fisiculturismo</span></div>
+        <div class="stat"><b class="gold-t" data-count="60" data-suf="+">0</b><span>atletas formados</span></div>
+        <div class="stat"><b class="gold-t" data-count="100" data-suf="+">0</b><span>títulos conquistados pela equipe</span></div>
+        <div class="stat"><b class="gold-t" data-count="1300" data-suf="+">0</b><span>atendimentos realizados</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN -->
+  <section class="band veil" id="dor">
+    <div class="wrap">
+      <div class="kicker rv">Você já viveu isso?</div>
+      <h2 class="h2 rv d1">Começa a dieta na segunda. <span class="gold-t">Desiste antes do domingo.</span></h2>
+      <div class="week">
+        <div class="day rv" style="--w:100%"><small>Segunda</small><h3>Tudo perfeito</h3><p>Alimentação controlada, treino dobrado e a promessa de que dessa vez vai ser diferente.</p><div class="bar"><i></i></div></div>
+        <div class="day rv d1" style="--w:70%"><small>Quarta</small><h3>A vida acontece</h3><p>O trabalho aperta, o sono piora, aparece uma viagem, um plantão, um compromisso de família.</p><div class="bar"><i></i></div></div>
+        <div class="day rv d2" style="--w:38%"><small>Sexta</small><h3>O plano desmorona</h3><p>A estratégia que parecia perfeita no papel fica inviável. A comida sai do controle e o treino perde intensidade.</p><div class="bar"><i></i></div></div>
+        <div class="day rv d3" style="--w:12%"><small>Domingo</small><h3>"O problema sou eu"</h3><p>Falta de disciplina, metabolismo lento, genética ruim. E na segunda tudo recomeça do zero.</p><div class="bar"><i></i></div></div>
+      </div>
+      <div class="turn rv">
+        <div><h3>O problema não é você. <span class="gold-t">É a estratégia.</span></h3><p>Uma dieta pode estar tecnicamente correta e mesmo assim não funcionar para você. O seu trabalho, o seu sono, o seu estresse e a sua recuperação precisam entrar na conta.</p></div>
+        <a class="btn btn-wa wa" data-msg="geral" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Quero um plano que caiba na minha rotina</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="band" id="metodo">
+    <div class="wrap">
+      <div class="kicker rv">O método #CASTROTEAM</div>
+      <h2 class="h2 rv d1">Transformação corporal <span class="gold-t">inteligente</span></h2>
+      <p class="lead rv d2">Ela não começa com uma dieta pronta nem com um treino copiado. Começa entendendo você: histórico, rotina, objetivos, alimentação, experiência de treino e os obstáculos que hoje travam a sua evolução.</p>
+      <div class="pillars">
+        <article class="pillar rv">
+          <svg viewBox="0 0 52 52" fill="none" stroke="url(#gg)" stroke-width="2"><circle cx="26" cy="17" r="8"/><path d="M10 46c2-10 9-15 16-15s14 5 16 15"/><path d="M40 8l4 4-4 4" /></svg>
+          <h3>Individualização</h3>
+          <p>Duas pessoas com o mesmo peso e o mesmo objetivo vivem realidades diferentes. Quem treina cinco vezes por semana e quem tem 30 minutos três vezes; quem trabalha em horário comercial e quem faz 12x36. O protocolo se adapta à pessoa.</p>
+        </article>
+        <article class="pillar rv d1">
+          <svg viewBox="0 0 52 52" fill="none" stroke="url(#gg)" stroke-width="2"><path d="M6 44h40"/><path d="M10 44V34h8v10M22 44V26h8v18M34 44V14h8v30"/><path d="M8 24l12-8 8 4 16-12"/></svg>
+          <h3>Progressão estratégica</h3>
+          <p>Você não precisa começar fazendo tudo. Começa pelo que cabe na sua realidade atual e, conforme o corpo responde, treino, alimentação, volume e intensidade são ajustados.</p>
+        </article>
+        <article class="pillar rv d2">
+          <svg viewBox="0 0 52 52" fill="none" stroke="url(#gg)" stroke-width="2"><path d="M8 12h28v20H20l-8 7v-7H8z"/><path d="M40 20h4v18h-4v6l-7-6H24"/></svg>
+          <h3>Acompanhamento próximo</h3>
+          <p>A maior causa de abandono não é falta de informação: é não saber o que fazer quando o peso não muda, a fome aumenta ou o sono piora. É aí que a gente entra, sem você esperar meses para ajustar.</p>
+        </article>
+      </div>
+
+      <div class="integral">
+        <div class="rv">
+          <div class="kicker">Além do espelho</div>
+          <h3>Alta performance <span class="gold-t">integral</span></h3>
+          <p class="lead">Um corpo que evolui enquanto a energia, o foco e a memória ficam para trás não é alta performance de verdade. O objetivo é construir um corpo capaz de acompanhar a vida que você quer ter.</p>
+          <div class="chips"><span class="chip">Mais disposição para trabalhar</span><span class="chip">Confiança para se posicionar</span><span class="chip">Autonomia na alimentação</span><span class="chip">Controle da própria rotina</span></div>
+        </div>
+        <div class="orbit rv d1" id="orbit">
+          <div class="ring"></div><div class="ring"></div>
+          <div class="core"><img src="img/emblem.png" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="band veil" id="quem-somos">
+    <div class="wrap about">
+      <div class="about-pic rv">
+        <div class="ph"><img src="img/side.jpg" alt="Mateus Castro treinando"></div>
+        <div class="sig"><b>MATEUS CASTRO</b><span>Fundador e head coach</span></div>
+      </div>
+      <div>
+        <div class="kicker rv">Quem somos</div>
+        <h2 class="h2 rv d1">Eu vivi os dois extremos para entender o que <span class="gold-t">realmente funciona.</span></h2>
+        <p class="lead rv d2">Por muito tempo acreditei que o resultado viria de fazer mais, sofrer mais, me cobrar mais. Hoje sei que força de vontade não compensa uma estratégia mal estruturada.</p>
+        <div class="timeline">
+          <div class="tl rv"><small>A infância</small><h3>O começo de tudo</h3><p>Depois de parar com os esportes, ganhei muito peso e sofri bullying. Foi aí que nasceu a vontade de mudar.</p></div>
+          <div class="tl rv"><small>15 anos</small><h3>Muita vontade, pouco direcionamento</h3><p>Entrei na academia no dia do meu aniversário. Parei de comer, perdi peso e veio o efeito rebote. Continuei estudando como o corpo funciona.</p></div>
+          <div class="tl rv"><small>17 anos em diante</small><h3>Campeão nos palcos</h3><p>Campeão mineiro, brasileiro e sul-americano, com mais de 17 títulos no fisiculturismo. Aprendi muito sobre treino e nutrição, e quase nada sobre sono, saúde mental e vida fora dos palcos.</p></div>
+          <div class="tl rv"><small>Nasce a #CASTROTEAM</small><h3>Do atleta para o coach</h3><p>Participei da formação de mais de 60 atletas, que juntos conquistaram mais de 100 títulos para a equipe.</p></div>
+          <div class="tl rv"><small>2023</small><h3>Encerrei a carreira nos palcos</h3><p>Eu já não queria ser o melhor a qualquer custo. Queria ser a melhor pessoa para minha família e para quem confia no meu trabalho. Sono, produtividade, recuperação e saúde integral passaram a fazer parte do acompanhamento.</p></div>
+        </div>
+        <blockquote class="quote rv">A maioria das pessoas não falha por falta de vontade. Elas falham porque recebem estratégias incompatíveis com a sua realidade.<cite>Mateus Castro, depois de mais de 1.300 atendimentos</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="band" id="resultados">
+    <div class="wrap">
+      <div class="kicker rv">Resultados</div>
+      <h2 class="h2 rv d1">Um ecossistema que já transformou <span class="gold-t">mais de 1.300 histórias</span></h2>
+      <div class="team rv">
+        <img src="img/team.jpg" alt="Alunos e equipe CastroTeam no Treinão e Workshop Back to Basics">
+        <div class="txt">
+          <div class="kicker">Treinão #CASTROTEAM</div>
+          <h3>Aqui ninguém treina sozinho.</h3>
+          <p>Treinões, workshops como o Back to Basics e uma equipe multidisciplinar acompanhando cada aluno de perto.</p>
+        </div>
+      </div>
+      <div class="proof">
+        <div class="ph rv"><img src="img/helper.jpg" alt="Mateus em treino técnico acompanhado por alunos"><div class="cap"><b>Experiência de palco</b><span>Anos de competição, bastidores e observação clínica viraram método.</span></div></div>
+        <div class="nums">
+          <div class="num rv"><b class="gold-t" data-count="1300" data-suf="+">0</b><span>atendimentos realizados</span></div>
+          <div class="num rv d1"><b class="gold-t" data-count="100" data-suf="+">0</b><span>títulos conquistados pela equipe</span></div>
+          <div class="num rv d2"><b class="gold-t" data-count="60" data-suf="+">0</b><span>atletas de fisiculturismo formados</span></div>
+        </div>
+      </div>
+      <h3 class="rv" style="font-size:24px;margin-top:56px">Quem já passou pelo nosso time</h3>
+      <div class="who">
+        <div class="rv"><b>Iniciantes</b>que nunca tinham conseguido manter uma rotina</div>
+        <div class="rv d1"><b>Quem já treina há anos</b>e estagnou nos resultados</div>
+        <div class="rv d2"><b>Homens e mulheres</b>de todas as idades</div>
+        <div class="rv"><b>Profissionais</b>com rotinas intensas e plantões</div>
+        <div class="rv d1"><b>Casais</b>que querem evoluir juntos</div>
+        <div class="rv d2"><b>Atletas</b>de alto desempenho</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM -->
+  <section class="band veil" id="plataforma">
+    <div class="wrap plat">
+      <div>
+        <div class="kicker rv">Como funciona</div>
+        <h2 class="h2 rv d1">Você não recebe só um plano. Recebe <span class="gold-t">direção.</span></h2>
+        <div class="steps">
+          <div class="step rv"><i></i><div><b>Aplicação</b><span>Um questionário rápido para entender o seu momento e o formato ideal para você.</span></div></div>
+          <div class="step rv d1"><i></i><div><b>Avaliação detalhada</b><span>Objetivo, histórico, rotina, tendências familiares, disponibilidade, alimentação e suas maiores dificuldades.</span></div></div>
+          <div class="step rv d2"><i></i><div><b>Estratégia personalizada</b><span>Treino individualizado, dieta específica, suplementação e fitoterápicos realmente funcionais para você.</span></div></div>
+          <div class="step rv d3"><i></i><div><b>Check-ins e ajustes</b><span>Acompanhamento da evolução na plataforma, com ajustes estratégicos periódicos e suporte durante todo o processo.</span></div></div>
+        </div>
+        <div class="btns rv">
+          <a class="btn btn-gold plat-link" href="#">Entrar na plataforma</a>
+          <a class="btn btn-wa wa" data-msg="geral" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Tirar dúvidas</a>
+        </div>
+      </div>
+      <div class="rv d1">
+        <div class="phone" aria-label="Ilustração da plataforma de acompanhamento">
+          <div class="screen">
+            <div class="scr-top"><img src="img/emblem.png" alt=""><b>Minha evolução</b><span style="color:var(--mute)">Sem. 8</span></div>
+            <div class="card"><small>Peso corporal</small><div class="big">−6,4 kg</div>
+              <svg class="spark" viewBox="0 0 200 60" preserveAspectRatio="none"><defs><linearGradient id="sf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9a467" stop-opacity=".45"/><stop offset="1" stop-color="#d9a467" stop-opacity="0"/></linearGradient></defs><path d="M0 8 L25 12 L50 11 L75 20 L100 24 L125 30 L150 33 L175 42 L200 46 L200 60 L0 60Z" fill="url(#sf)"/><path d="M0 8 L25 12 L50 11 L75 20 L100 24 L125 30 L150 33 L175 42 L200 46" fill="none" stroke="#f6dcaa" stroke-width="2"/></svg></div>
+            <div class="row2">
+              <div class="card"><small>Adesão à dieta</small><div class="big">86%</div><div class="prog"><i style="width:86%"></i></div></div>
+              <div class="card"><small>Treinos</small><div class="big">24/28</div><div class="prog"><i style="width:85%"></i></div></div>
+            </div>
+            <div class="card"><small>Check-in da semana</small><div class="check">Fotos de evolução enviadas</div><div class="check">Medidas atualizadas</div><div class="check">Ajuste de dieta liberado</div></div>
+            <div class="card"><small>Comunidade <span class="soon">em breve</span></small><div style="margin-top:4px">Troque ideia com outros alunos do time</div></div>
+          </div>
+        </div>
+        <p class="note" style="text-align:center">Tela ilustrativa, com números de exemplo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULATOR -->
+  <section class="band" id="simulador">
+    <div class="wrap">
+      <div class="kicker rv">Simulador de shape</div>
+      <h2 class="h2 rv d1">Veja uma projeção do <span class="gold-t">seu físico.</span></h2>
+      <p class="lead rv d2">Envie uma foto de frente, sem camisa ou com roupa justa, escolha o objetivo e arraste. A foto é processada no seu próprio aparelho e não é enviada a nenhum servidor.</p>
+      <div class="sim">
+        <div class="rv">
+          <div class="stage" id="stage">
+            <canvas id="simBefore"></canvas><canvas id="simAfter"></canvas>
+            <div class="divider" id="divider"></div>
+            <span class="lbl l">Hoje</span><span class="lbl r">Projeção</span>
+            <div class="marker" id="marker"></div>
+            <input class="compare" id="compare" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+          </div>
+          <p class="hint">Toque na foto sobre a sua cintura para ajustar o centro do efeito. Arraste a linha para comparar.</p>
+        </div>
+        <div class="panel rv d1">
+          <h3>Monte a sua projeção</h3>
+          <div class="seg" role="group" aria-label="Objetivo">
+            <button type="button" id="mLose" aria-pressed="true">Emagrecer</button>
+            <button type="button" id="mGain" aria-pressed="false">Ganhar massa</button>
+          </div>
+          <label class="up"><input type="file" id="file" accept="image/*">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4M6 10l6-6 6 6M4 20h16"/></svg><span id="upTxt">Carregar minha foto</span></label>
+          <div class="field">
+            <label for="kg"><span id="kgLbl">Quantos quilos quer perder?</span><output id="kgOut">10 kg</output></label>
+            <input type="range" id="kg" min="0" max="30" value="10">
+          </div>
+          <div class="field">
+            <label for="cx"><span>Centro do corpo</span></label>
+            <input type="range" id="cx" min="25" max="75" value="50">
+          </div>
+          <p class="note">Projeção ilustrativa feita por deformação da imagem. Não é promessa de resultado: o prazo e o resultado real dependem da sua avaliação, rotina e consistência.</p>
+          <div class="btns" style="margin-top:20px">
+            <a class="btn btn-wa wa" data-msg="sim" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Quero chegar nesse shape</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="band veil" id="planos">
+    <div class="wrap">
+      <div class="kicker rv">Planos</div>
+      <h2 class="h2 rv d1">Comece em dezembro. <span class="gold-t">Chegue diferente em março.</span></h2>
+      <div class="plans">
+        <article class="plan hot rv">
+          <span class="ribbon"><i></i>Últimas 2 vagas para dezembro</span>
+          <h3>Consultoria completa</h3>
+          <p style="color:var(--mute)">Dieta + Treino + Protocolo, com acompanhamento individualizado.</p>
+          <div class="price"><s>R$ 497</s><b class="gold-t">R$ 397</b><small>condição especial de dezembro</small></div>
+          <ul class="list">
+            <li>Treino individualizado para a sua rotina</li>
+            <li>Dieta específica, sem viver em função dela</li>
+            <li>Protocolo com suplementação e fitoterápicos funcionais para você</li>
+            <li>Check-ins e ajustes estratégicos periódicos</li>
+            <li>Acompanhamento da evolução na plataforma</li>
+            <li>Suporte durante todo o processo</li>
+          </ul>
+          <div class="clock" id="clock" aria-label="Tempo restante da oferta"></div>
+          <div class="btns">
+            <a class="btn btn-wa wa" data-msg="promo" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Agendar meu horário agora</a>
+          </div>
+        </article>
+        <article class="plan rv d1">
+          <h3 style="margin-top:0">Atletas e competição</h3>
+          <p style="color:var(--mute)">Preparação para palco com quem formou mais de 60 atletas e conquistou mais de 17 títulos.</p>
+          <ul class="list">
+            <li>Periodização completa até o campeonato</li>
+            <li>Estratégia de pico com saúde em primeiro lugar</li>
+            <li>Acompanhamento próximo e frequente</li>
+          </ul>
+          <div class="price"><b style="font-size:40px">Sob consulta</b></div>
+          <div class="btns"><a class="btn btn-ghost wa" data-msg="atleta" href="#">Falar com o coach</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="duvidas">
+    <div class="wrap">
+      <div class="kicker rv">Dúvidas</div>
+      <h2 class="h2 rv d1">Perguntas frequentes</h2>
+      <div class="faq rv d2">
+        <details><summary>Preciso treinar duas horas por dia?</summary><p>Não. O plano é montado a partir do tempo que você realmente tem. Tem aluno que treina cinco vezes por semana e aluno que tem 30 minutos, três vezes. Os dois evoluem.</p></details>
+        <details><summary>Vou ter que abandonar a minha vida social?</summary><p>Não. A sua rotina faz parte da estratégia: viagens, plantões, compromissos de família e fins de semana entram no planejamento para que ele seja executável de verdade.</p></details>
+        <details><summary>Trabalho em escala (12x36, plantão). Funciona para mim?</summary><p>Sim. É justamente para esse tipo de rotina que a individualização existe: o protocolo se adapta à pessoa, e não obriga a pessoa a viver em função dele.</p></details>
+        <details><summary>A consultoria é online?</summary><p>Sim. Treino, nutrição e acompanhamento são feitos online, com check-ins na plataforma e contato direto com a equipe pelo WhatsApp.</p></details>
+        <details><summary>Como eu começo?</summary><p>Chame no WhatsApp ou responda a aplicação. A equipe entende o seu momento, suas necessidades e entra em contato para definir o melhor planejamento para o seu caso.</p></details>
+        <details><summary>Já sou aluno. Onde acesso o meu plano?</summary><p>No botão "Entrar", no topo da página, você acessa a plataforma com o seu login.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="band final veil">
+    <img class="bigmark" src="img/emblem.png" alt="">
+    <div class="wrap">
+      <h2 class="rv">Você não precisa mudar toda a sua vida hoje. <span class="gold-t">Só precisa tomar uma decisão.</span></h2>
+      <p class="lead rv d1">Uma decisão que muda os seus próximos meses. Transforme seu corpo, recupere a sua confiança e eleve a sua performance com saúde.</p>
+      <div class="btns rv d2">
+        <a class="btn btn-wa wa" data-msg="promo" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg>Garantir minha vaga de dezembro</a>
+        <a class="btn btn-ghost plat-link" href="#">Já sou aluno, entrar</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="CastroTeam">
+    <div>
+      <div>WhatsApp: <a class="wa" data-msg="geral" href="#">(31) 97141-8323</a></div>
+      <div>Instagram: <a href="https://www.instagram.com/castrocoach_" target="_blank" rel="noopener">@castrocoach_</a></div>
+      <div>Plataforma do aluno: <a class="plat-link" href="#">castroteam.com.br</a></div>
+    </div>
+    <div>© <span id="yr"></span> CastroTeam · High Performance Coaching</div>
+  </div>
+</footer>
+
+<a class="fab wa" id="fab" data-msg="geral" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#ico-wa"/></svg><span>Tire suas dúvidas</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dcaa"/><stop offset=".55" stop-color="#d9a467"/><stop offset="1" stop-color="#9c5f2c"/></linearGradient>
+    <symbol id="ico-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></symbol>
+  </defs>
+</svg>
+
+<script>
+{
+/* =================== CONFIG (edite aqui) =================== */
+const WHATSAPP = "5531971418323";
+const PLATFORM_URL = "https://www.castroteam.com.br/";
+const YT_ID = "ra7dx8Z68JA";
+const PROMO_END = new Date(2026, 11, 31, 23, 59, 59); // fim da oferta de dezembro
+const MSGS = {
+  geral: "Olá, Mateus! Vim pelo site da CastroTeam e quero tirar minhas dúvidas sobre a consultoria.",
+  promo: "Olá! Quero garantir uma das últimas vagas de dezembro: Dieta + Treino + Protocolo por R$ 397. Quero agendar meu horário.",
+  sim: "Olá! Fiz a simulação de shape no site da CastroTeam e quero saber como chegar nesse resultado.",
+  atleta: "Olá! Sou atleta e quero saber sobre a preparação para competição com a CastroTeam."
+};
+/* =========================================================== */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const waUrl = k => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MSGS[k] || MSGS.geral)}`;
+$$(".wa").forEach(a => { a.href = waUrl(a.dataset.msg); a.target = "_blank"; a.rel = "noopener"; });
+$(".wa-promo").href = waUrl("promo"); $(".wa-promo").target = "_blank";
+$$(".plat-link").forEach(a => { a.href = PLATFORM_URL; a.target = "_blank"; a.rel = "noopener"; });
+$("#yr").textContent = new Date().getFullYear();
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+/* ---------------- INTRO ---------------- */
+const intro = $("#intro"), s1 = $("#s1"), s2 = $("#s2"), s3 = $("#s3");
+let stage = 0, finished = false, mTimer = null;
+$$(".s1 h1 .w").forEach((w, wi) => {
+  let i = wi * 6;
+  w.innerHTML = [...w.dataset.w].map(c => `<span class="ch${wi ? " gold-t" : ""}" style="--i:${i++}">${c}</span>`).join("");
+});
+const show = el => { [s1, s2, s3].forEach(s => s.classList.toggle("on", s === el)); };
+
+function finishIntro() {
+  if (finished) return; finished = true;
+  clearTimeout(mTimer);
+  const f = $("#ytf"); if (f) f.remove();
+  intro.classList.add("out");
+  document.body.classList.remove("locked");
+  setTimeout(() => { intro.remove(); document.body.classList.add("ready"); }, reduce ? 50 : 650);
+  try { sessionStorage.setItem("ct_intro", "1"); } catch (e) {}
+}
+
+const canEmbed = !/claude|anthropic|usercontent/i.test(location.hostname) && location.protocol.startsWith("http");
+function startVideo(withSound) {
+  stage = 2; show(s2);
+  if (!canEmbed) return;
+  $("#vfall").hidden = true;
+  const f = document.createElement("iframe");
+  f.id = "ytf";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.title = "Vídeo: a história da CastroTeam";
+  f.src = `https://www.youtube-nocookie.com/embed/${YT_ID}?autoplay=1&mute=${withSound ? 0 : 1}&playsinline=1&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.addEventListener("load", () => {
+    f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: "ct" }), "*");
+  });
+  $("#vbox").appendChild(f);
+  if (!withSound) $("#unmute").hidden = false;
+}
+addEventListener("message", e => {
+  if (!/youtube/.test(e.origin)) return;
+  try { const d = JSON.parse(e.data); if (d.info && d.info.playerState === 0 && stage === 2) startMontage(); } catch (_) {}
+});
+$("#unmute").onclick = () => {
+  const f = $("#ytf"); if (!f) return;
+  f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "unMute", args: [] }), "*");
+  f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "setVolume", args: [100] }), "*");
+  $("#unmute").hidden = true;
+};
+
+async function startMontage() {
+  if (stage === 3 || finished) return;
+  stage = 3;
+  const f = $("#ytf"); if (f) f.remove();
+  show(s3);
+  if (reduce) { await wait(400); finishIntro(); return; }
+  const slides = $$(".slide"), prog = $("#mprog");
+  const D = 2100, total = slides.length * D + 3200;
+  prog.animate([{ width: "0%" }, { width: "100%" }], { duration: total, easing: "linear", fill: "forwards" });
+  for (let i = 0; i < slides.length && !finished; i++) {
+    const s = slides[i], left = s.classList.contains("l");
+    const pic = s.querySelector(".pic"), img = pic.querySelector("img");
+    s.querySelector(".blur").style.backgroundImage = `url(${s.dataset.img})`;
+    img.src = s.dataset.img; img.style.objectPosition = s.dataset.pos;
+    s.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, fill: "forwards" });
+    const from = left ? "polygon(0 0,0 0,0 100%,0 100%)" : "polygon(100% 0,100% 0,100% 100%,100% 100%)";
+    pic.animate([{ clipPath: from }, { clipPath: "polygon(12% 0,100% 0,88% 100%,0 100%)" }], { duration: 700, easing: "cubic-bezier(.7,0,.2,1)", fill: "forwards" });
+    img.animate([{ transform: "scale(1.3)" }, { transform: "scale(1.05)" }], { duration: D + 400, easing: "ease-out", fill: "forwards" });
+    s.querySelectorAll(".gl").forEach((g, k) => g.animate(
+      [{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0 0 0)", offset: .5 }, { clipPath: "inset(0 0 0 100%)" }],
+      { duration: 900, delay: 150 + k * 120, easing: "cubic-bezier(.7,0,.2,1)", fill: "forwards" }));
+    s.querySelectorAll(".big span").forEach((sp, k) => sp.animate([{ transform: "translateY(105%)" }, { transform: "none" }], { duration: 700, delay: 300 + k * 110, easing: "cubic-bezier(.2,.8,.1,1)", fill: "forwards" }));
+    s.querySelector(".small").animate([{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }], { duration: 600, delay: 650, fill: "forwards" });
+    await wait(D - 350);
+    if (finished) return;
+    s.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: `translateX(${left ? 6 : -6}%)` }], { duration: 450, easing: "ease-in", fill: "forwards" });
+    $(".flash").animate([{ opacity: 0 }, { opacity: .35 }, { opacity: 0 }], { duration: 500 });
+    await wait(350);
+  }
+  if (finished) return;
+  const fl = $(".final-logo"), lg = fl.querySelector(".lg");
+  $(".flash").animate([{ opacity: 0 }, { opacity: .8 }, { opacity: 0 }], { duration: 900 });
+  fl.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, fill: "forwards" });
+  lg.animate([{ transform: "scale(.7)", filter: "blur(14px)" }, { transform: "scale(1)", filter: "blur(0)" }], { duration: 1100, easing: "cubic-bezier(.2,.8,.1,1)", fill: "forwards" });
+  fl.querySelector(".shine").animate([{ backgroundPosition: "150% 0" }, { backgroundPosition: "-50% 0" }], { duration: 1300, delay: 600, easing: "ease-in-out", fill: "forwards" });
+  await wait(2300);
+  if (finished) return;
+  lg.animate([{ transform: "scale(1)", opacity: 1 }, { transform: "scale(7)", opacity: 0 }], { duration: 900, easing: "cubic-bezier(.7,0,.2,1)", fill: "forwards" });
+  await wait(500);
+  finishIntro();
+}
+
+$("#playStory").onclick = () => startVideo(true);
+$("#toSite").onclick = () => startMontage();
+$("#skipVideo").onclick = () => startMontage();
+$("#skipAll").onclick = finishIntro;
+addEventListener("keydown", e => { if (e.key === "Escape" && !finished) finishIntro(); });
+
+let seen = false; try { seen = sessionStorage.getItem("ct_intro") === "1"; } catch (e) {}
+if (seen || location.hash.length > 1) { intro.remove(); finished = true; document.body.classList.remove("locked"); requestAnimationFrame(() => document.body.classList.add("ready")); }
+else {
+  requestAnimationFrame(() => show(s1));
+  mTimer = setTimeout(() => { if (stage === 0) startVideo(false); }, 6500);
+}
+
+/* ---------------- HEADER / MENU / PROMO ---------------- */
+const hdr = $("#hdr"), fab = $("#fab");
+const onScroll = () => {
+  const y = scrollY;
+  hdr.classList.toggle("solid", y > 30);
+  fab.classList.toggle("on", y > 500);
+};
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+$("#burger").onclick = () => { const m = $("#menu"); const o = m.classList.toggle("open"); $("#burger").setAttribute("aria-expanded", o); };
+$$("#menu a").forEach(a => a.addEventListener("click", () => $("#menu").classList.remove("open")));
+
+const pad = n => String(n).padStart(2, "0");
+function tick() {
+  const ms = PROMO_END - new Date();
+  if (ms <= 0) { $("#promo").hidden = true; $("#clock").hidden = true; return; }
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+  $("#promoCd").textContent = `termina em ${d}d ${pad(h)}h ${pad(m)}m ${pad(s)}s`;
+  $("#clock").innerHTML = [[d, "dias"], [pad(h), "horas"], [pad(m), "min"], [pad(s), "seg"]].map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join("");
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------------- REVEAL + COUNTERS ---------------- */
+const countUp = el => {
+  const to = +el.dataset.count, suf = el.dataset.suf || "", t0 = performance.now(), dur = 1800;
+  const step = t => { const p = Math.min(1, (t - t0) / dur), v = Math.round(to * (1 - Math.pow(1 - p, 3)));
+    el.textContent = v.toLocaleString("pt-BR") + suf; if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+};
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("in");
+  e.target.querySelectorAll("[data-count]").forEach(countUp);
+  if (e.target.dataset.count) countUp(e.target);
+  io.unobserve(e.target);
+}), { threshold: .15, rootMargin: "0px 0px -6% 0px" });
+$$(".rv").forEach(el => io.observe(el));
+
+/* orbit labels */
+const orbitItems = ["Sono", "Foco", "Produtividade", "Recuperação", "Saúde geral", "Rotina"];
+const orbit = $("#orbit");
+orbit.insertAdjacentHTML("beforeend", orbitItems.map((t, i) => {
+  const a = i / orbitItems.length * Math.PI * 2 - Math.PI / 2;
+  return `<div class="dot" style="transform:translate(${Math.cos(a) * 42}cqi,${Math.sin(a) * 42}cqi)"><span>${t}</span></div>`;
+}).join(""));
+orbit.style.containerType = "inline-size";
+
+/* ---------------- BACKGROUND FX ---------------- */
+const cv = $("#bgfx"), cx2 = cv.getContext("2d"), bgp = $("#bgphoto"), mark = $("#bgmark");
+let W = 0, H = 0, dpr = Math.min(2, devicePixelRatio || 1), lastY = scrollY, vel = 0;
+const resize = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx2.setTransform(dpr, 0, 0, dpr, 0, 0); };
+resize(); addEventListener("resize", resize);
+const dust = Array.from({ length: Math.min(90, Math.round(innerWidth / 14)) }, () => ({ x: Math.random(), y: Math.random(), r: Math.random() * 1.8 + .4, s: Math.random() * .4 + .15, a: Math.random() * .6 + .2, p: Math.random() * 6.28 }));
+function frame(t) {
+  const y = scrollY; vel += ((y - lastY) - vel) * .1; lastY = y;
+  bgp.style.transform = `translate3d(0,${-y * .04}px,0) scale(1.1)`;
+  mark.style.transform = `translateY(-50%) rotate(${y * .03}deg)`;
+  cx2.clearRect(0, 0, W, H);
+  // light beams
+  for (let k = 0; k < 2; k++) {
+    const bx = ((t * .00004 * (k ? 1 : -1.3) + k * .5 + y * .0002) % 1.4 + 1.4) % 1.4 - .2;
+    const g = cx2.createLinearGradient(bx * W - 200, 0, bx * W + 200, 0);
+    g.addColorStop(0, "rgba(217,164,103,0)"); g.addColorStop(.5, "rgba(217,164,103,.07)"); g.addColorStop(1, "rgba(217,164,103,0)");
+    cx2.save(); cx2.translate(bx * W, H / 2); cx2.rotate(-.35); cx2.translate(-bx * W, -H / 2);
+    cx2.fillStyle = g; cx2.fillRect(bx * W - 200, -H, 400, H * 3); cx2.restore();
+  }
+  // dust
+  for (const d of dust) {
+    d.y -= (d.s + Math.abs(vel) * .02) / H * 2.2; if (d.y < -.02) { d.y = 1.02; d.x = Math.random(); }
+    const x = (d.x + Math.sin(t * .0004 + d.p) * .01) * W, yy = d.y * H;
+    cx2.globalAlpha = d.a * (.6 + .4 * Math.sin(t * .002 + d.p));
+    cx2.fillStyle = "#f0cd93"; cx2.beginPath(); cx2.arc(x, yy, d.r, 0, 6.283); cx2.fill();
+  }
+  cx2.globalAlpha = 1;
+  if (!reduce) requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* ---------------- SIMULATOR ---------------- */
+const cb = $("#simBefore"), ca = $("#simAfter"), bctx = cb.getContext("2d"), actx = ca.getContext("2d", { willReadFrequently: true });
+let srcData = null, mode = "lose", wy = .58, pending = false;
+const kg = $("#kg"), cxIn = $("#cx"), marker = $("#marker");
+
+function demoFigure() {
+  const w = 600, h = 800; cb.width = ca.width = w; cb.height = ca.height = h;
+  const g = bctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, "#1b1713"); g.addColorStop(1, "#0b0a09");
+  bctx.fillStyle = g; bctx.fillRect(0, 0, w, h);
+  bctx.strokeStyle = "rgba(217,164,103,.08)";
+  for (let x = 0; x < w; x += 40) { bctx.beginPath(); bctx.moveTo(x, 0); bctx.lineTo(x, h); bctx.stroke(); }
+  const body = bctx.createLinearGradient(150, 0, 450, 0);
+  body.addColorStop(0, "#6e4423"); body.addColorStop(.45, "#d9a467"); body.addColorStop(.55, "#e7bd85"); body.addColorStop(1, "#6e4423");
+  bctx.fillStyle = body;
+  bctx.beginPath(); bctx.arc(300, 115, 52, 0, 6.283); bctx.fill();
+  bctx.beginPath();
+  bctx.moveTo(272, 160); bctx.lineTo(328, 160); bctx.lineTo(332, 195);
+  bctx.bezierCurveTo(420, 200, 462, 215, 470, 260);
+  bctx.bezierCurveTo(488, 360, 492, 440, 476, 520); bctx.lineTo(452, 520);
+  bctx.bezierCurveTo(452, 440, 440, 360, 430, 320);
+  bctx.bezierCurveTo(440, 420, 452, 470, 430, 560);
+  bctx.bezierCurveTo(440, 620, 420, 700, 410, 800); bctx.lineTo(190, 800);
+  bctx.bezierCurveTo(180, 700, 160, 620, 170, 560);
+  bctx.bezierCurveTo(148, 470, 160, 420, 170, 320);
+  bctx.bezierCurveTo(160, 360, 148, 440, 148, 520); bctx.lineTo(124, 520);
+  bctx.bezierCurveTo(108, 440, 112, 360, 130, 260);
+  bctx.bezierCurveTo(138, 215, 180, 200, 268, 195); bctx.closePath(); bctx.fill();
+  bctx.fillStyle = "rgba(10,10,10,.25)";
+  bctx.beginPath(); bctx.ellipse(300, 470, 6, 9, 0, 0, 6.283); bctx.fill();
+  bctx.fillStyle = "rgba(255,255,255,.55)"; bctx.font = "500 20px Jost, sans-serif"; bctx.textAlign = "center";
+  bctx.fillText("Exemplo: carregue a sua foto", 300, 40);
+  srcData = bctx.getImageData(0, 0, w, h); wy = .6;
+}
+function loadPhoto(file) {
+  const url = URL.createObjectURL(file), img = new Image();
+  img.onload = () => {
+    const max = 900, k = Math.min(1, max / Math.max(img.width, img.height));
+    const w = Math.round(img.width * k), h = Math.round(img.height * k);
+    cb.width = ca.width = w; cb.height = ca.height = h;
+    bctx.drawImage(img, 0, 0, w, h); srcData = bctx.getImageData(0, 0, w, h);
+    $("#stage").style.aspectRatio = `${w}/${h}`;
+    wy = .58; cxIn.value = 50; $("#upTxt").textContent = "Trocar foto";
+    URL.revokeObjectURL(url); schedule();
+  };
+  img.src = url;
+}
+const gauss = (v, m, s) => Math.exp(-(((v - m) / s) ** 2));
+function render() {
+  pending = false; if (!srcData) return;
+  const w = srcData.width, h = srcData.height, sd = srcData.data, out = actx.createImageData(w, h), od = out.data;
+  const t = +kg.value / +kg.max, cxp = +cxIn.value / 100 * w, bw = w * .3;
+  for (let y = 0; y < h; y++) {
+    const v = y / h;
+    let s = mode === "lose"
+      ? .24 * t * gauss(v, wy, .17) + .1 * t * gauss(v, wy - .2, .14) + .06 * t * gauss(v, wy + .2, .12)
+      : -.15 * t * gauss(v, wy - .27, .1) - .07 * t * gauss(v, wy - .12, .08) + .06 * t * gauss(v, wy, .07);
+    const row = y * w * 4;
+    for (let x = 0; x < w; x++) {
+      const dx = x - cxp, f = Math.exp(-((dx / bw) ** 2));
+      let sx = cxp + dx * (1 + s * f);
+      if (sx < 0) sx = 0; else if (sx > w - 1.001) sx = w - 1.001;
+      const x0 = sx | 0, fr = sx - x0, i0 = row + x0 * 4, i1 = i0 + 4, o = row + x * 4;
+      od[o] = sd[i0] + (sd[i1] - sd[i0]) * fr;
+      od[o + 1] = sd[i0 + 1] + (sd[i1 + 1] - sd[i0 + 1]) * fr;
+      od[o + 2] = sd[i0 + 2] + (sd[i1 + 2] - sd[i0 + 2]) * fr;
+      od[o + 3] = 255;
+    }
+  }
+  actx.putImageData(out, 0, 0);
+  ca.style.filter = mode === "gain" ? `contrast(${1 + t * .14}) saturate(${1 + t * .12})` : `contrast(${1 + t * .06})`;
+  placeMarker();
+}
+const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(render); } };
+function placeMarker() {
+  const st = $("#stage").getBoundingClientRect(), cw = ca.width, ch = ca.height;
+  const k = Math.min(st.width / cw, st.height / ch), ox = (st.width - cw * k) / 2, oy = (st.height - ch * k) / 2;
+  marker.style.left = ox + (+cxIn.value / 100) * cw * k + "px"; marker.style.top = oy + wy * ch * k + "px";
+}
+function setMode(m) {
+  mode = m; $("#mLose").setAttribute("aria-pressed", m === "lose"); $("#mGain").setAttribute("aria-pressed", m === "gain");
+  kg.max = m === "lose" ? 30 : 12; if (+kg.value > +kg.max) kg.value = kg.max;
+  $("#kgLbl").textContent = m === "lose" ? "Quantos quilos quer perder?" : "Quantos quilos de massa quer ganhar?";
+  updKg(); schedule();
+}
+const updKg = () => { $("#kgOut").textContent = (mode === "lose" ? "−" : "+") + kg.value + " kg"; };
+$("#mLose").onclick = () => setMode("lose"); $("#mGain").onclick = () => setMode("gain");
+kg.oninput = () => { updKg(); schedule(); }; cxIn.oninput = schedule;
+$("#file").onchange = e => { const f = e.target.files[0]; if (f) loadPhoto(f); };
+const cmp = $("#compare"), div = $("#divider");
+const setCmp = p => { ca.style.clipPath = `inset(0 0 0 ${p}%)`; div.style.left = p + "%"; };
+cmp.oninput = () => setCmp(+cmp.value);
+// drag divider anywhere / tap to set waist
+const stEl = $("#stage"); let dragging = false, downX = 0, downY = 0;
+stEl.addEventListener("pointerdown", e => { if (e.target === cmp) return; dragging = true; downX = e.clientX; downY = e.clientY; });
+stEl.addEventListener("pointermove", e => {
+  if (!dragging) return; const r = stEl.getBoundingClientRect();
+  if (Math.abs(e.clientX - downX) > 8) { const p = Math.max(0, Math.min(100, (e.clientX - r.left) / r.width * 100)); cmp.value = p; setCmp(p); }
+});
+stEl.addEventListener("pointerup", e => {
+  if (!dragging) return; dragging = false;
+  if (Math.hypot(e.clientX - downX, e.clientY - downY) < 8) {
+    const r = stEl.getBoundingClientRect(), cw = ca.width, ch = ca.height;
+    const k = Math.min(r.width / cw, r.height / ch), ox = (r.width - cw * k) / 2, oy = (r.height - ch * k) / 2;
+    const px = (e.clientX - r.left - ox) / (cw * k), py = (e.clientY - r.top - oy) / (ch * k);
+    if (px >= 0 && px <= 1 && py >= 0 && py <= 1) { cxIn.value = Math.round(Math.max(25, Math.min(75, px * 100))); wy = Math.max(.3, Math.min(.85, py)); schedule(); }
+  }
+});
+addEventListener("resize", placeMarker);
+demoFigure(); updKg(); render();
+}
+</script>
+<script>
+if(self!==top){document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)return;const h=a.getAttribute("href");if(h&&!h.startsWith("#")){e.preventDefault();e.stopPropagation();let t=document.getElementById("demoToast");if(!t){t=document.createElement("div");t.id="demoToast";t.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:999;background:#19A7E8;color:#04101f;font:600 15px system-ui,sans-serif;padding:12px 18px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.4)";document.body.appendChild(t)}t.textContent="Demonstração: os links externos ficam desativados aqui";t.style.opacity=1;clearTimeout(t._h);t._h=setTimeout(()=>t.style.opacity=0,2200)}},true)}
+</script>
+</body>
+</html>
