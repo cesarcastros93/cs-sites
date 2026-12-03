@@ -20,7 +20,7 @@ LAYOUT: intro do logo → hero → portfólio ao vivo → serviços → robô 24
 :root{color-scheme:dark;--bg:#0B1A3A;--bg2:#081329;--card:#102247;--line:rgba(120,170,230,.18);--ink:#EEF3FB;--mute:#9DB0CC;--cy:#19A7E8;--cy2:#7FD3F7;--gold:#F2B33D;--wa:#25D366;--r:18px}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px;overflow-x:clip;overflow-anchor:none}
+html{scroll-padding-top:94px;overflow-x:clip;overflow-anchor:none}
 body{overflow-anchor:none}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
 body.lock{overflow:hidden}
@@ -66,9 +66,10 @@ body{background:radial-gradient(ellipse at 20% 0%,#0f2556 0%,#081329 45%,#04080f
 /* header */
 header{position:sticky;top:0;z-index:50;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
 header.solid{background:rgba(8,19,41,.86);backdrop-filter:blur(14px);border-color:var(--line)}
-.nav{display:flex;align-items:center;gap:26px;min-height:74px}
+.nav{display:flex;align-items:center;gap:26px;min-height:84px}
 .nav .logo{margin-right:auto;display:flex}
-.nav .logo svg{height:40px;width:auto}
+.nav .logo svg{height:54px;width:auto}
+@media(max-width:560px){.nav .logo svg{height:46px}}
 .menu{display:flex;gap:22px;font-size:15px;white-space:nowrap}
 .menu a{text-decoration:none;color:var(--mute)}.menu a:hover{color:var(--ink)}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px}
